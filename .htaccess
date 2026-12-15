@@ -11,6 +11,15 @@
     RewriteCond %{REQUEST_FILENAME} -d
     RewriteRule ^ - [L]
 
+    # Subcategory clean URLs: map /product-category/<cat>/<subcat> to /product-category/<cat>.html
+    RewriteRule ^product-category/([^/]+)/([^/]+)/?$ product-category/$1.html [END]
+
+    # Product detail fallback: serve existing product/<slug>.html if present, else fallback template
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html !-f
+    RewriteRule ^product/([^/]+)/?$ product/private-label-advance-skin-serum-manufacturer.html [END]
+
     # Clean URLs: map /page to /page.html if it exists
     RewriteCond %{REQUEST_FILENAME}.html -f
     RewriteRule ^(.+?)/?$ $1.html [L]

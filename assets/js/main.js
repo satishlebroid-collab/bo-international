@@ -252,4 +252,354 @@
             }
         }
     }
+
+    // 10. Product Category Sidebar Accordion & Subcategory Routing (matches bointernational.net)
+    var catSidebarList = document.querySelector('.cat-sidebar-list');
+    if (catSidebarList) {
+        var baseUrl = (document.body.getAttribute('data-base-url') || '/bointernational-html/').replace(/\/?$/, '/');
+        var categorySubItems = {
+            'skincare': [
+                ['Anti Ageing', 'anti-ageing'],
+                ['Body Butter', 'body-butter'],
+                ['Body Mist', 'body-mist'],
+                ['Derma Products', 'derma-products'],
+                ['Face Oil', 'face-oil'],
+                ['Hand Cream & Lotion', 'hand-cream-lotion'],
+                ['Tan Removal Products', 'tan-removal-products'],
+                ['Body Lotions', 'body-lotions'],
+                ['Body Oils', 'body-oils'],
+                ['Face Creams', 'face-creams'],
+                ['Face Packs & Masks', 'face-masks-packs'],
+                ['Face Wash and Cleanser', 'face-wash-and-cleanser'],
+                ['Moisturizers', 'moisturizers'],
+                ['Night Face Creams', 'night-face-creams'],
+                ['Peel Off Masks', 'peel-off-masks'],
+                ['Face Scrubs', 'face-scrubs'],
+                ['Skin Serums', 'skin-serums'],
+                ['Skin Toners', 'skin-toners'],
+                ['Sleeping Sheet Masks', 'sleeping-sheet-masks'],
+                ['Sunscreen', 'sunscreen']
+            ],
+            'baby-care': [
+                ['Nipple Butter', 'nipple-butter'],
+                ['Baby Face Wash', 'baby-face-wash'],
+                ['Baby Shampoo', 'baby-shampoo'],
+                ['Baby Body Oil', 'baby-body-oil'],
+                ['Baby Hair Oil', 'baby-hair-oil'],
+                ['Baby Lotions', 'baby-lotions'],
+                ['Nappy Rash Cream', 'nappy-rash-cream']
+            ],
+            'haircare': [
+                ['Hair Mask', 'hair-mask'],
+                ['Hair Conditioners', 'hair-conditioners'],
+                ['Hair Oils', 'hair-oils'],
+                ['Hair Serum', 'hair-serum'],
+                ['Hair Shampoos', 'hair-shampoos'],
+                ['Hair Styling Creams', 'hair-styling-creams'],
+                ['Hair Spray', 'hair-spray']
+            ],
+            'mens-grooming': [
+                ['Beard Wash', 'beard-wash'],
+                ['Beard Grooming', 'beard-grooming'],
+                ['Hair Styling Wax', 'hair-styling-wax'],
+                ['Mens Gels', 'mens-gels'],
+                ['Mens Creams', 'mens-creams'],
+                ['Hair Styling Gel', 'hair-styling-gel']
+            ],
+            'bath-and-shower': [
+                ['Bath Salts', 'bath-salts'],
+                ['Body Scrub', 'body-scrub'],
+                ['Body Wash', 'body-wash'],
+                ['Soaps', 'soaps'],
+                ['Shower Gels', 'shower-gels'],
+                ['Bath Oils', 'bath-oils']
+            ],
+            'intimate-care': [
+                ['Sexual Wellness Products', 'sexual-wellness-products'],
+                ['Intimate Foaming Wash', 'intimate-foaming-wash'],
+                ['Intimate Wash', 'intimate-wash'],
+                ['Intimate Oil', 'intimate-oil'],
+                ['Intimate Toner', 'intimate-toner'],
+                ['Anti Chafing Cream', 'anti-chafing-cream']
+            ],
+            'oral-care': [
+                ['Mouthwash', 'mouthwash'],
+                ['Toothpaste', 'toothpaste']
+            ],
+            'mother-care': [
+                ['Breast Firming Creams', 'breast-firming-creams'],
+                ['Stretch Mark Cream', 'stretch-mark-cream'],
+                ['Stretch Mark Oil', 'stretch-mark-oil']
+            ],
+            'ayurvedic-products': [
+                ['Ayurvedic Hair Oils', 'ayurvedic-hair-oils'],
+                ['Ayurvedic Pain Relief Oils', 'ayurvedic-pain-relief-oils']
+            ],
+            'hygiene': [
+                ['Hand Sanitizers', 'hand-sanitizers'],
+                ['Hand Wash', 'hand-wash']
+            ],
+            'private-label-pet-care': [
+                ['Pet Dental Care', 'pet-dental-care'],
+                ['Pet Grooming Products', 'pet-grooming-products'],
+                ['Pet Paw Care', 'pet-paw-care'],
+                ['Pet Shampoo and Wash', 'pet-shampoo-and-wash']
+            ],
+            'pet-care': [
+                ['Pet Dental Care', 'pet-dental-care'],
+                ['Pet Grooming Products', 'pet-grooming-products'],
+                ['Pet Paw Care', 'pet-paw-care'],
+                ['Pet Shampoo and Wash', 'pet-shampoo-and-wash']
+            ],
+            'aromatherapy': [
+                ['Essential Oil Sets', 'essential-oil-sets'],
+                ['Essential Oil Blends', 'essential-oil-blends']
+            ],
+            'lipcare': [
+                ['Lip Liner', 'lip-liner'],
+                ['Lip Oil', 'lip-oil'],
+                ['Lip Stain', 'lip-stain'],
+                ['Lip Tint', 'lip-tint'],
+                ['Lip Balm', 'lip-balm'],
+                ['Lip Scrub', 'lip-scrub'],
+                ['Lip Butter', 'lip-butter'],
+                ['Lip Gloss', 'lip-gloss'],
+                ['Lip Mask', 'lip-mask'],
+                ['Lip Plumper', 'lip-plumper']
+            ],
+            'makeup-and-beauty-care': [
+                ['Bronzer', 'bronzer'],
+                ['Color Cosmetic', 'color-cosmetic'],
+                ['Eye Cosmetic', 'eye-cosmetic'],
+                ['Face Makeup', 'face-makeup'],
+                ['Foundation', 'foundation'],
+                ['Korean Cosmetics', 'korean-cosmetics'],
+                ['Makeup Primer', 'makeup-primer'],
+                ['Makeup Removers', 'makeup-removers'],
+                ['Palettes', 'palettes']
+            ],
+            'nail-care': [
+                ['Cuticle Oils', 'cuticle-oils'],
+                ['Nail Balm', 'nail-balm']
+            ],
+            'foot-care': [
+                ['Foot Balm', 'foot-balm'],
+                ['Foot Cream', 'foot-cream'],
+                ['Foot Scrub', 'foot-scrub']
+            ],
+            'home-care-products': [
+                ['Polish', 'polish']
+            ],
+            'natural-oils': [
+                ['Essential Oils', 'essential-oils'],
+                ['Carrier Oils', 'carrier-oils'],
+                ['Fragrance Oils', 'fragrance-oils']
+            ],
+            'aerosol-products': [
+                ['Cologne', 'cologne'],
+                ['Air Freshener', 'air-freshener'],
+                ['Deodorant', 'deodorant']
+            ],
+            'perfumes': []
+        };
+
+        var pathParts = window.location.pathname.replace(/\/+$/, '').split('/');
+        var catIdx = pathParts.indexOf('product-category');
+        var activeCatSlug = (catIdx !== -1 && pathParts[catIdx + 1]) ? pathParts[catIdx + 1].replace(/\.html$/, '') : '';
+        var activeSubSlug = (catIdx !== -1 && pathParts[catIdx + 2]) ? pathParts[catIdx + 2].replace(/\.html$/, '') : '';
+        var activeSubLabel = '';
+
+        var chevronSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+
+        catSidebarList.querySelectorAll('.cat-sidebar-item').forEach(function (item) {
+            var link = item.querySelector('.cat-sidebar-link');
+            if (!link) return;
+
+            var href = link.getAttribute('href') || '';
+            var slug = href.split('/').filter(Boolean).pop() || '';
+            var subItems = categorySubItems[slug] || [];
+
+            var chevron = link.querySelector('.cat-sidebar-chevron');
+            if (chevron) {
+                chevron.innerHTML = chevronSvg;
+            }
+
+            if (subItems.length > 0) {
+                var subUl = document.createElement('ul');
+                subUl.className = 'cat-sidebar-sublist';
+
+                subItems.forEach(function (entry) {
+                    var label = entry[0];
+                    var subSlug = entry[1];
+                    var li = document.createElement('li');
+                    var a = document.createElement('a');
+                    a.href = baseUrl + 'product-category/' + slug + '/' + subSlug;
+                    a.textContent = label;
+                    if (slug === activeCatSlug && subSlug === activeSubSlug) {
+                        a.classList.add('is-sub-active');
+                        activeSubLabel = label;
+                    }
+                    li.appendChild(a);
+                    subUl.appendChild(li);
+                });
+
+                item.appendChild(subUl);
+                var isCurrentCatOpen = (slug === activeCatSlug && activeSubSlug !== '');
+                if (isCurrentCatOpen) {
+                    item.classList.add('is-open');
+                }
+                link.setAttribute('aria-expanded', isCurrentCatOpen ? 'true' : 'false');
+
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var wasOpen = item.classList.contains('is-open');
+                    catSidebarList.querySelectorAll('.cat-sidebar-item.is-open').forEach(function (openItem) {
+                        openItem.classList.remove('is-open');
+                        var openLink = openItem.querySelector('.cat-sidebar-link');
+                        if (openLink) openLink.setAttribute('aria-expanded', 'false');
+                    });
+                    if (!wasOpen) {
+                        item.classList.add('is-open');
+                        link.setAttribute('aria-expanded', 'true');
+                    }
+                });
+            }
+        });
+
+        if (activeSubLabel) {
+            document.title = 'Private Label ' + activeSubLabel + ' Manufacturer | Bo International';
+            var heroH1 = document.querySelector('.cat-hero-inner h1');
+            var heroSub = document.querySelector('.cat-hero-sub');
+            var introH2 = document.querySelector('.cat-intro h2');
+            var introP = document.querySelector('.cat-intro p');
+            if (heroH1) heroH1.textContent = 'Private Label ' + activeSubLabel;
+            if (heroSub) heroSub.textContent = 'White Label ' + activeSubLabel + ' | ' + activeSubLabel + ' Manufacturer';
+            if (introH2) introH2.textContent = 'Explore A Wide Range of ' + activeSubLabel;
+            if (introP) {
+                introP.textContent = 'Explore custom-formulated private label ' + activeSubLabel + ' products crafted in our ISO 22716, WHO-GMP, and FDA-registered manufacturing facility. Every formulation is tailored to your brand requirements, target market, and packaging preferences.';
+            }
+
+            var cardsGrid = document.querySelector('.cat-cards-grid');
+            if (cardsGrid) {
+                var existingImgs = Array.prototype.map.call(cardsGrid.querySelectorAll('.cat-product-thumb img'), function (img) {
+                    return img.getAttribute('src');
+                });
+                var fallbackImg = existingImgs[0] || (baseUrl + 'assets/images/categories/Skin-Care-Range.jpg');
+                var variantPrefixes = [
+                    'Private Label Herbal ',
+                    'Private Label Organic ',
+                    'Private Label Luxury ',
+                    'Private Label Clinical ',
+                    'Private Label Botanical ',
+                    'Private Label Custom '
+                ];
+                var subProductUrl = (activeCatSlug === 'skincare' && activeSubSlug === 'skin-serums')
+                    ? (baseUrl + 'product/private-label-advance-skin-serum-manufacturer')
+                    : (activeCatSlug === 'mother-care' && activeSubSlug === 'stretch-mark-cream')
+                        ? (baseUrl + 'product/private-label-anti-stretch-marks-cream-manufacturer')
+                        : null;
+
+                cardsGrid.innerHTML = variantPrefixes.map(function (prefix, idx) {
+                    var imgSrc = existingImgs[idx % Math.max(existingImgs.length, 1)] || fallbackImg;
+                    var title = prefix + activeSubLabel;
+                    var productSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+                    var cardHref = subProductUrl || (baseUrl + 'product/' + productSlug);
+                    return '<a href="' + cardHref + '" class="cat-product-card">'
+                        + '<div class="cat-product-thumb"><img src="' + imgSrc + '" alt="' + title + '" loading="lazy"></div>'
+                        + '<h3>' + title + '</h3>'
+                        + '</a>';
+                }).join('');
+            }
+        }
+
+        // Save clicked product card info so the product details page displays exact title, image & breadcrumb
+        var catCardsGrid = document.querySelector('.cat-cards-grid');
+        if (catCardsGrid) {
+            catCardsGrid.addEventListener('click', function (e) {
+                var card = e.target.closest('.cat-product-card');
+                if (!card) return;
+                var h3 = card.querySelector('h3');
+                var img = card.querySelector('img');
+                var activeCatLink = catSidebarList.querySelector('.cat-sidebar-link.is-active span');
+                try {
+                    sessionStorage.setItem('bo_selected_product', JSON.stringify({
+                        href: card.getAttribute('href'),
+                        title: h3 ? h3.textContent.trim() : '',
+                        img: img ? img.getAttribute('src') : '',
+                        catLabel: activeCatLink ? activeCatLink.textContent.trim() : '',
+                        catUrl: activeCatSlug ? (baseUrl + 'product-category/' + activeCatSlug) : (baseUrl + 'products'),
+                        subLabel: activeSubLabel || '',
+                        subUrl: activeSubLabel ? (baseUrl + 'product-category/' + activeCatSlug + '/' + activeSubSlug) : ''
+                    }));
+                } catch (err) {}
+            });
+        }
+    }
+
+    // 11. Dynamic Product Details Page Hydration (for /product/<slug> routes)
+    if (window.location.pathname.indexOf('/product/') !== -1) {
+        var prodPathParts = window.location.pathname.replace(/\/+$/, '').split('/');
+        var prodIdx = prodPathParts.indexOf('product');
+        var prodSlug = (prodIdx !== -1 && prodPathParts[prodIdx + 1]) ? prodPathParts[prodIdx + 1].replace(/\.html$/, '') : '';
+        var staticProductSlugs = [
+            'private-label-advance-skin-serum-manufacturer',
+            'private-label-anti-stretch-marks-cream-manufacturer',
+            'private-label-bakuchiol-serum-manufacturer',
+            'private-label-hemp-oil-serum-manufacturer',
+            'private-label-kokum-stretch-marks-cream-manufacturer'
+        ];
+
+        var storedProd = null;
+        try {
+            var rawProd = sessionStorage.getItem('bo_selected_product');
+            if (rawProd) {
+                var parsedProd = JSON.parse(rawProd);
+                if (parsedProd && parsedProd.href && window.location.pathname.indexOf(parsedProd.href) !== -1) {
+                    storedProd = parsedProd;
+                }
+            }
+        } catch (err) {}
+
+        var isFallbackProduct = prodSlug && staticProductSlugs.indexOf(prodSlug) === -1;
+        if (isFallbackProduct || storedProd) {
+            var displayTitle = (storedProd && storedProd.title)
+                ? storedProd.title
+                : prodSlug.split('-').map(function (w) { return w ? (w.charAt(0).toUpperCase() + w.slice(1)) : ''; }).join(' ');
+
+            document.title = displayTitle + ' | Bo International';
+            var prodH1 = document.querySelector('.product-summary-box h1');
+            if (prodH1) prodH1.textContent = displayTitle;
+
+            var prodImg = document.querySelector('.product-gallery-box img');
+            if (prodImg) {
+                if (storedProd && storedProd.img) prodImg.setAttribute('src', storedProd.img);
+                prodImg.setAttribute('alt', displayTitle);
+            }
+
+            var breadcrumbNav = document.querySelector('.breadcrumb-bar nav');
+            if (breadcrumbNav && storedProd) {
+                var baseB = (document.body.getAttribute('data-base-url') || '/bointernational-html/').replace(/\/?$/, '/');
+                var crumbs = '<a href="' + baseB + '">Home</a> / ';
+                if (storedProd.catLabel && storedProd.catUrl) {
+                    crumbs += '<a href="' + storedProd.catUrl + '">' + storedProd.catLabel + '</a> / ';
+                }
+                if (storedProd.subLabel && storedProd.subUrl) {
+                    crumbs += '<a href="' + storedProd.subUrl + '">' + storedProd.subLabel + '</a> / ';
+                }
+                crumbs += '<strong>' + displayTitle + '</strong>';
+                breadcrumbNav.innerHTML = crumbs;
+            }
+
+            var tabDetails = document.getElementById('tab-details');
+            if (tabDetails && isFallbackProduct) {
+                tabDetails.innerHTML = '<p><strong>' + displayTitle + '</strong> is custom-formulated in our ISO 22716:2007, WHO-GMP, and U.S. FDA MoCRA-compliant manufacturing facility. Designed for private label and contract manufacturing brands, every batch undergoes strict stability and quality testing.</p>'
+                    + '<p>We offer complete customization of active ingredient concentrations, botanical extracts, natural fragrance profiles, texture, and packaging (bottles, jars, tubes, pumps, and cartons) tailored to your brand positioning.</p>';
+            }
+
+            var tabPL = document.getElementById('tab-private-label');
+            if (tabPL && isFallbackProduct) {
+                tabPL.innerHTML = '<p>Launch <strong>' + displayTitle + '</strong> under your own brand with flexible MOQs, custom active concentrations, bespoke bottle/tube/jar sourcing, and complete label design &amp; export compliance.</p>';
+            }
+        }
+    }
 })();
