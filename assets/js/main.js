@@ -623,4 +623,88 @@
             }
         }
     }
+
+    // 12. Blog Category AJAX Pagination (fetches assets/data/blogs.json)
+    var blogFeedCol = document.querySelector('.blog-feed-col[data-blog-category]');
+    if (blogFeedCol) {
+        var blogCatSlug = blogFeedCol.getAttribute('data-blog-category');
+        var blogGrid = blogFeedCol.querySelector('.blog-cards-grid');
+        var paginationBar = blogFeedCol.querySelector('.pagination-bar');
+        var PER_PAGE = 4;
+
+        function renderPagination(currentPage, totalPages) {
+            if (!paginationBar) return;
+            var html = '';
+            for (var p = 1; p <= totalPages; p++) {
+                html += '<button type="button" class="page-num' + (p === currentPage ? ' is-active' : '') + '" data-page="' + p + '">' + p + '</button>';
+            }
+            if (currentPage < totalPages) {
+                html += '<button type="button" class="page-num is-nav-plain" data-page="' + (currentPage + 1) + '" aria-label="Next page">&raquo;</button>';
+                html += '<button type="button" class="page-num" data-page="' + totalPages + '">Last &raquo;</button>';
+            }
+            paginationBar.innerHTML = html;
+        }
+
+        function renderBlogPosts(posts) {
+            if (!blogGrid) return;
+            blogGrid.innerHTML = posts.map(function (post) {
+                return '<article class="blog-card">'
+                    + '<a href="' + post.url + '" class="blog-card-img">'
+                    + '<img src="' + post.image + '" alt="' + post.title + '" loading="lazy">'
+                    + '</a>'
+                    + '<div class="blog-card-body">'
+                    + '<h2><a href="' + post.url + '">' + post.title + '</a></h2>'
+                    + '<p>' + post.excerpt + '</p>'
+                    + '<a href="' + post.url + '" class="read-more-link">Read more</a>'
+                    + '</div>'
+                    + '</article>';
+            }).join('');
+        }
+
+        function loadBlogPage(pageNum, shouldScroll) {
+            fetch(BASE_URL + 'assets/data/blogs.json')
+                .then(function (res) {
+                    if (!res.ok) throw new Error('Failed to load blogs.json');
+                    return res.json();
+                })
+                .then(function (data) {
+                    var allPosts = (data && data[blogCatSlug]) ? data[blogCatSlug] : [];
+                    if (!allPosts.length) return;
+                    var totalPages = Math.max(1, Math.ceil(allPosts.length / PER_PAGE));
+                    var safePage = Math.min(Math.max(1, pageNum), totalPages);
+                    var start = (safePage - 1) * PER_PAGE;
+                    var pagePosts = allPosts.slice(start, start + PER_PAGE);
+
+                    renderBlogPosts(pagePosts);
+                    renderPagination(safePage, totalPages);
+
+                    if (shouldScroll) {
+                        try {
+                            history.replaceState(null, '', '?page=' + safePage);
+                        } catch (err) {}
+                        var topY = blogFeedCol.getBoundingClientRect().top + window.scrollY - 110;
+                        window.scrollTo({ top: Math.max(0, topY), behavior: 'smooth' });
+                    }
+                })
+                .catch(function (err) {
+                    console.error(err);
+                });
+        }
+
+        if (paginationBar) {
+            paginationBar.addEventListener('click', function (e) {
+                var btn = e.target.closest('[data-page]');
+                if (!btn) return;
+                e.preventDefault();
+                var targetPage = parseInt(btn.getAttribute('data-page'), 10);
+                if (!isNaN(targetPage)) {
+                    loadBlogPage(targetPage, true);
+                }
+            });
+        }
+
+        var urlParams = new URLSearchParams(window.location.search);
+        var initPage = parseInt(urlParams.get('page'), 10) || 1;
+        loadBlogPage(initPage, false);
+    }
 })();

@@ -1750,3 +1750,163 @@
     background: var(--green);
     color: var(--white);
 }
+
+/* Blog Category Pages (matches bointernational.net/blogs/category/*) */
+.blog-category-section {
+    padding: 126px 0 68px;
+    background: var(--white);
+}
+.blog-category-title {
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 26px;
+}
+.blog-list-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+.blog-list-feed .blog-card {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 22px;
+    align-items: start;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+}
+.blog-list-feed .blog-card-img {
+    display: block;
+    overflow: hidden;
+}
+.blog-list-feed .blog-card-img img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 0;
+}
+.blog-list-feed .blog-card-body {
+    padding: 0;
+}
+.blog-list-feed .blog-card-body h2 {
+    font-size: 20px;
+    line-height: 27px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 8px;
+}
+.blog-list-feed .blog-card-body h2 a:hover {
+    color: var(--green-dark);
+}
+.blog-list-feed .blog-card-body p {
+    font-size: 14.5px;
+    line-height: 22px;
+    color: var(--text);
+    margin: 0 0 12px;
+}
+.blog-list-feed .read-more-link {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+.blog-list-feed .read-more-link:hover {
+    background: var(--green-dark);
+    color: var(--white);
+}
+.blog-feed-col .pagination-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 34px;
+}
+.blog-feed-col .page-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 12px;
+    background: var(--green);
+    color: var(--white);
+    border: 1px solid var(--green);
+    border-radius: 2px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.blog-feed-col .page-num:hover {
+    background: var(--green-dark);
+    border-color: var(--green-dark);
+}
+.blog-feed-col .page-num.is-active {
+    background: var(--white);
+    color: var(--dark);
+    border-color: var(--green);
+}
+.blog-feed-col .page-num.is-nav-plain {
+    background: transparent;
+    border-color: transparent;
+    color: var(--dark);
+    font-size: 18px;
+    padding: 0 8px;
+}
+.blog-feed-col .page-num.is-nav-plain:hover {
+    background: transparent;
+    color: var(--green-dark);
+}
+.blog-feed-col .page-dots {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    background: var(--green);
+    color: var(--white);
+    border-radius: 2px;
+    font-weight: 700;
+}
+.blog-sidebar .sidebar-widget {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    margin-bottom: 28px;
+}
+.sidebar-widget-title {
+    background: var(--green);
+    color: var(--dark);
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px 16px;
+    margin: 0 0 14px;
+}
+.blog-sidebar .sidebar-post-item {
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+.blog-sidebar .sidebar-post-item img {
+    width: 84px;
+    height: 64px;
+    border-radius: 0;
+}
+.blog-sidebar .sidebar-post-item h4 {
+    font-size: 13.5px;
+    line-height: 19px;
+    font-weight: 700;
+    color: var(--dark);
+}
+.blog-sidebar .sidebar-post-item:hover h4 {
+    color: var(--green-dark);
+}
