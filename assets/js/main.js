@@ -1,6 +1,27 @@
 (function () {
     'use strict';
 
+    var baseEl = document.querySelector('base');
+    var BASE_URL = (
+        window.BO_BASE_URL ||
+        (baseEl && baseEl.getAttribute('href')) ||
+        (document.body && document.body.getAttribute('data-base-url')) ||
+        '/'
+    ).replace(/\/?$/, '/');
+
+    // Keep same-page hash links working when <base href="..."> is set
+    document.addEventListener('click', function (e) {
+        var anchor = e.target.closest('a[href^="#"]');
+        if (!anchor) return;
+        var hash = anchor.getAttribute('href');
+        if (!hash || hash === '#') return;
+        var target = document.getElementById(hash.slice(1));
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+
     // 1. Sticky Header on Scroll
     var header = document.getElementById('siteHeader');
     function updateHeaderScroll() {
@@ -223,15 +244,15 @@
         if (input && q) input.value = params.get('s');
 
         var staticIndex = [
-            { type: 'Category', title: 'Skin Care Range', url: '/bointernational-html/product-category/skincare', desc: 'Anti-ageing serums, creams, lotions, face washes, sunscreens, toners, and masks.' },
-            { type: 'Category', title: 'Hair Care Range', url: '/bointernational-html/product-category/haircare', desc: 'Sulfate-free shampoos, conditioners, hair masks, serums, and herbal hair oils.' },
-            { type: 'Category', title: 'Mother Care Range', url: '/bointernational-html/product-category/mother-care', desc: 'Stretch mark creams, oils, and breast firming creams.' },
-            { type: 'Product', title: 'Private Label Bakuchiol Serum Manufacturer', url: '/bointernational-html/product/private-label-bakuchiol-serum-manufacturer', desc: 'Gentle plant-derived retinol alternative serum for anti-ageing & collagen boost.' },
-            { type: 'Product', title: 'Private Label Anti Stretch Marks Cream Manufacturer', url: '/bointernational-html/product/private-label-anti-stretch-marks-cream-manufacturer', desc: 'Cocoa butter & centella stretch mark cream for maternity care.' },
-            { type: 'Service', title: 'Private Label Cosmetic Manufacturing', url: '/bointernational-html/private-label-third-party-cosmetic-manufacturer', desc: 'Turnkey private label cosmetics manufacturing in India.' },
-            { type: 'Service', title: 'Contract Manufacturing', url: '/bointernational-html/contract-manufacturing', desc: 'End-to-end cosmetic contract manufacturing at scale.' },
-            { type: 'Service', title: 'Custom Formulation', url: '/bointernational-html/custom-formulation', desc: 'Bespoke R&D cosmetic formulation development.' },
-            { type: 'Blog', title: 'Drug or Cosmetic? Claims That Can Get Your Product in Trouble', url: '/bointernational-html/blogs/drug-and-cosmetic-fda-claims', desc: 'FDA compliance guide for cosmetic vs drug claims.' }
+            { type: 'Category', title: 'Skin Care Range', url: BASE_URL + 'product-category/skincare', desc: 'Anti-ageing serums, creams, lotions, face washes, sunscreens, toners, and masks.' },
+            { type: 'Category', title: 'Hair Care Range', url: BASE_URL + 'product-category/haircare', desc: 'Sulfate-free shampoos, conditioners, hair masks, serums, and herbal hair oils.' },
+            { type: 'Category', title: 'Mother Care Range', url: BASE_URL + 'product-category/mother-care', desc: 'Stretch mark creams, oils, and breast firming creams.' },
+            { type: 'Product', title: 'Private Label Bakuchiol Serum Manufacturer', url: BASE_URL + 'product/private-label-bakuchiol-serum-manufacturer', desc: 'Gentle plant-derived retinol alternative serum for anti-ageing & collagen boost.' },
+            { type: 'Product', title: 'Private Label Anti Stretch Marks Cream Manufacturer', url: BASE_URL + 'product/private-label-anti-stretch-marks-cream-manufacturer', desc: 'Cocoa butter & centella stretch mark cream for maternity care.' },
+            { type: 'Service', title: 'Private Label Cosmetic Manufacturing', url: BASE_URL + 'private-label-third-party-cosmetic-manufacturer', desc: 'Turnkey private label cosmetics manufacturing in India.' },
+            { type: 'Service', title: 'Contract Manufacturing', url: BASE_URL + 'contract-manufacturing', desc: 'End-to-end cosmetic contract manufacturing at scale.' },
+            { type: 'Service', title: 'Custom Formulation', url: BASE_URL + 'custom-formulation', desc: 'Bespoke R&D cosmetic formulation development.' },
+            { type: 'Blog', title: 'Drug or Cosmetic? Claims That Can Get Your Product in Trouble', url: BASE_URL + 'blogs/drug-and-cosmetic-fda-claims', desc: 'FDA compliance guide for cosmetic vs drug claims.' }
         ];
 
         if (q) {
@@ -256,7 +277,7 @@
     // 10. Product Category Sidebar Accordion & Subcategory Routing (matches bointernational.net)
     var catSidebarList = document.querySelector('.cat-sidebar-list');
     if (catSidebarList) {
-        var baseUrl = (document.body.getAttribute('data-base-url') || '/bointernational-html/').replace(/\/?$/, '/');
+        var baseUrl = BASE_URL;
         var categorySubItems = {
             'skincare': [
                 ['Anti Ageing', 'anti-ageing'],
@@ -578,7 +599,7 @@
 
             var breadcrumbNav = document.querySelector('.breadcrumb-bar nav');
             if (breadcrumbNav && storedProd) {
-                var baseB = (document.body.getAttribute('data-base-url') || '/bointernational-html/').replace(/\/?$/, '/');
+                var baseB = BASE_URL;
                 var crumbs = '<a href="' + baseB + '">Home</a> / ';
                 if (storedProd.catLabel && storedProd.catUrl) {
                     crumbs += '<a href="' + storedProd.catUrl + '">' + storedProd.catLabel + '</a> / ';

@@ -23,7 +23,7 @@
     max-width: 50%;
     text-align: left;
     border-radius: 10px;
-    background: rgba(0, 0, 0, 0.35);
+    /* background: rgba(0, 0, 0, 0.35); */
     padding: 24px 28px;
 }
 
@@ -1621,6 +1621,7 @@
     color: var(--green-dark);
     padding-left: 4px;
 }
+
 .cat-sidebar-sublist li a.is-sub-active {
     color: var(--green);
     font-weight: 700;
