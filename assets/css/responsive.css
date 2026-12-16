@@ -136,6 +136,15 @@
         margin-top: 20px;
     }
 
+    section.cf-intro-sec .container .cf-intro-card {
+        margin-top: -41px;
+    }
+
+    section.cf-intro-sec .container .cf-intro-card .cf-intro-head .cf-small-icon {
+        position: absolute;
+        left: -17px;
+    }
+
     .pl-img-360 img {
         width: 100%;
         max-width: 360px;
@@ -422,15 +431,32 @@
     .blog-category-section {
         padding: 98px 0 48px;
     }
+
     .blog-category-title {
         font-size: 26px;
         line-height: 32px;
     }
+
     .blog-list-feed .blog-card {
         grid-template-columns: 1fr;
         gap: 14px;
     }
+
     .blog-list-feed .blog-card-img img {
         height: 200px;
+    }
+
+    .cf-intro-card {
+        padding: 24px 18px;
+    }
+
+    .cf-intro-head {
+        padding-left: 0;
+    }
+
+    .cf-small-icon {
+        position: static;
+        width: 68px;
+        margin-bottom: 10px;
     }
 }

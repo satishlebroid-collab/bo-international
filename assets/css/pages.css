@@ -573,33 +573,50 @@
     margin-top: -70px;
     position: relative;
     z-index: 4;
-    padding: 36px 18px;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
-    border-radius: 6px;
+    padding: 36px 48px;
+    /* box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06); */
+    border-radius: 14px;
 }
 
-.cf-intro-card .cf-intro-grid .cf-intro-text h2 {
-    padding-left: 19px;
+.cf-intro-head {
+    padding-left: 54px;
+    /* margin-bottom: 26px; */
 }
 
-.cf-intro-card .cf-intro-grid .cf-intro-text h3 {
-    padding-left: 19px;
+.cf-intro-head h2 {
+    font-size: 28px;
+    line-height: 34px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 6px;
 }
 
-.cf-intro-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 1fr;
-    gap: 36px;
-    align-items: center;
+.cf-intro-head h3 {
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 500;
+    color: var(--text);
+    margin: 0;
 }
 
 .cf-small-icon {
-    width: 110px;
+    width: 96px;
     height: auto;
-    margin-bottom: 12px;
     position: absolute;
-    top: -74px;
-    left: -27px;
+    top: -54px;
+    left: -24px;
+}
+
+.cf-intro-photo {
+    max-width: 80%;
+    margin: 0 auto 28px;
+}
+
+.cf-intro-body p {
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--text);
+    margin-bottom: 14px;
 }
 
 .cf-intro-text h2,
@@ -712,7 +729,7 @@
     z-index: 4;
     background: #ffffff;
     padding: 34px 40px;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    /* box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1); */
 }
 
 .cf-compliance-list {
