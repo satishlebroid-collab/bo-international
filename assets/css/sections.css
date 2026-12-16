@@ -826,6 +826,7 @@ section.section-pad.certifications-section .container .section-header h2 {
     font-size: 23px;
     line-height: 35px;
     font-weight: 1000;
+    margin-bottom: 3px;
 }
 
 @media (min-width: 1440px) {
