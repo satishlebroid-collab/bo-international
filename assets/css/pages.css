@@ -1451,7 +1451,7 @@
 .cat-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(3, 6, 6, 0.78) 0%, rgba(3, 6, 6, 0.45) 100%);
+    /* background: linear-gradient(90deg, rgba(3, 6, 6, 0.78) 0%, rgba(3, 6, 6, 0.45) 100%); */
 }
 
 .cat-hero-inner {
@@ -1951,4 +1951,28 @@
 
 .blog-sidebar .sidebar-post-item:hover h4 {
     color: var(--green-dark);
+}
+
+.cat-perfumes-section-faq {
+    padding: 10px 0 4px;
+    background: var(--white);
+}
+
+.cat-perfumes-section-faq h2 {
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 20px;
+}
+
+.cat-perfumes-why {
+    margin-top: 40px;
+}
+
+.cat-perfumes-why p {
+    font-size: 15px;
+    line-height: 25px;
+    color: var(--text);
+    margin: 0 0 12px;
 }

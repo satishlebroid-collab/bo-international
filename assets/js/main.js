@@ -275,8 +275,8 @@
     }
 
     // 10. Product Category Sidebar Accordion & Subcategory Routing (matches bointernational.net)
-    var catSidebarList = document.querySelector('.cat-sidebar-list');
-    if (catSidebarList) {
+    function initCategorySidebar(catSidebarList) {
+        if (!catSidebarList) return;
         var baseUrl = BASE_URL;
         var categorySubItems = {
             'skincare': [
@@ -421,7 +421,22 @@
                 ['Air Freshener', 'air-freshener'],
                 ['Deodorant', 'deodorant']
             ],
-            'perfumes': []
+            'perfumes': [
+                ['Baby Mist Cologne', 'baby-mist-cologne'],
+                ["Kids' Perfume", 'kids-perfume'],
+                ['No Gas Deodorant', 'no-gas-deodorant'],
+                ['Unisex Perfume', 'unisex-perfume'],
+                ["Women's Perfume", 'womens-perfume'],
+                ["Men's Perfume", 'mens-perfume'],
+                ['Elixir De Parfum', 'elixir-de-parfum'],
+                ['Car Perfume', 'car-perfume'],
+                ['Pocket Perfume', 'pocket-perfume'],
+                ['Extrait De Parfum', 'extrait-de-parfum'],
+                ['Brand-Inspired Perfume', 'brand-inspired-perfume'],
+                ['Solid Perfume', 'solid-perfume'],
+                ['Eau De Parfum (EDP)', 'eau-de-parfum-edp'],
+                ['Roll-On Perfume', 'roll-on-perfume']
+            ]
         };
 
         var pathParts = window.location.pathname.replace(/\/+$/, '').split('/');
@@ -552,9 +567,46 @@
                         subLabel: activeSubLabel || '',
                         subUrl: activeSubLabel ? (baseUrl + 'product-category/' + activeCatSlug + '/' + activeSubSlug) : ''
                     }));
-                } catch (err) {}
+                } catch (err) { }
             });
         }
+    }
+
+    var leftSideInclude = document.getElementById('leftSideCategoryList');
+    if (leftSideInclude) {
+        var activeAttr = leftSideInclude.getAttribute('data-active-cat') || '';
+        fetch(BASE_URL + 'product-category/left-side-category-list.html')
+            .then(function (res) {
+                if (!res.ok) throw new Error('Failed to load left-side-category-list.html');
+                return res.text();
+            })
+            .then(function (html) {
+                var tmp = document.createElement('div');
+                tmp.innerHTML = html.trim();
+                var asideEl = tmp.firstElementChild;
+                if (!asideEl) return;
+
+                var targetSlug = activeAttr;
+                if (!targetSlug) {
+                    var parts = window.location.pathname.replace(/\/+$/, '').split('/');
+                    var idx = parts.indexOf('product-category');
+                    if (idx !== -1 && parts[idx + 1]) {
+                        targetSlug = parts[idx + 1].replace(/\.html$/, '');
+                    }
+                }
+                asideEl.querySelectorAll('.cat-sidebar-link').forEach(function (lnk) {
+                    var lSlug = (lnk.getAttribute('href') || '').split('/').filter(Boolean).pop() || '';
+                    lnk.classList.toggle('is-active', lSlug === targetSlug);
+                });
+
+                leftSideInclude.replaceWith(asideEl);
+                initCategorySidebar(asideEl.querySelector('.cat-sidebar-list'));
+            })
+            .catch(function (err) {
+                console.error(err);
+            });
+    } else {
+        initCategorySidebar(document.querySelector('.cat-sidebar-list'));
     }
 
     // 11. Dynamic Product Details Page Hydration (for /product/<slug> routes)
@@ -579,7 +631,7 @@
                     storedProd = parsedProd;
                 }
             }
-        } catch (err) {}
+        } catch (err) { }
 
         var isFallbackProduct = prodSlug && staticProductSlugs.indexOf(prodSlug) === -1;
         if (isFallbackProduct || storedProd) {
@@ -681,7 +733,7 @@
                     if (shouldScroll) {
                         try {
                             history.replaceState(null, '', '?page=' + safePage);
-                        } catch (err) {}
+                        } catch (err) { }
                         var topY = blogFeedCol.getBoundingClientRect().top + window.scrollY - 110;
                         window.scrollTo({ top: Math.max(0, topY), behavior: 'smooth' });
                     }
