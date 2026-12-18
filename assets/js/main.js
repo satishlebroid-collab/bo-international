@@ -355,7 +355,8 @@
         var pathParts = window.location.pathname.replace(/\/+$/, '').split('/');
         var catIdx = pathParts.indexOf('product-category');
         var activeCatSlug = (catIdx !== -1 && pathParts[catIdx + 1]) ? pathParts[catIdx + 1].replace(/\.html$/, '') : '';
-        var activeSubSlug = (catIdx !== -1 && pathParts[catIdx + 2]) ? pathParts[catIdx + 2].replace(/\.html$/, '') : '';
+        var urlParams = new URLSearchParams(window.location.search);
+        var activeSubSlug = urlParams.get('sub') || ((catIdx !== -1 && pathParts[catIdx + 2]) ? pathParts[catIdx + 2].replace(/\.html$/, '') : '');
         var activeSubLabel = '';
 
         var chevronSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
@@ -382,7 +383,7 @@
                     var subSlug = entry[1];
                     var li = document.createElement('li');
                     var a = document.createElement('a');
-                    a.href = baseUrl + 'product-category/' + slug + '/' + subSlug;
+                    a.href = baseUrl + 'product-category/' + slug + '?sub=' + encodeURIComponent(subSlug);
                     a.textContent = label;
                     if (slug === activeCatSlug && subSlug === activeSubSlug) {
                         a.classList.add('is-sub-active');
@@ -416,7 +417,7 @@
         });
 
         if (activeSubLabel) {
-            document.title = 'Private Label ' + activeSubLabel + ' Manufacturer | Bo International';
+            document.title = 'Private Label ' + activeSubLabel + ' Manufacturer | LBH International';
             var heroH1 = document.querySelector('.cat-hero-inner h1');
             var heroSub = document.querySelector('.cat-hero-sub');
             var introH2 = document.querySelector('.cat-intro h2');
@@ -525,7 +526,7 @@
                 ? storedProd.title
                 : prodSlug.split('-').map(function (w) { return w ? (w.charAt(0).toUpperCase() + w.slice(1)) : ''; }).join(' ');
 
-            document.title = displayTitle + ' | Bo International';
+            document.title = displayTitle + ' | LBH International';
             var prodH1 = document.querySelector('.product-summary-box h1');
             if (prodH1) prodH1.textContent = displayTitle;
 
