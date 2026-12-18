@@ -177,8 +177,20 @@
 
 .pl-range-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 32px 24px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px 28px;
+}
+
+@media (min-width: 992px) {
+    .pl-range-grid > .pl-range-item:last-child:nth-child(3n + 1) {
+        grid-column: 1 / -1;
+    }
+
+    .pl-range-grid > .pl-range-item:last-child:nth-child(3n + 1) .pl-range-list {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 4px 28px;
+    }
 }
 
 .pl-range-icon {
@@ -199,13 +211,22 @@
     list-style: none;
     padding: 0;
     margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px 14px;
+}
+
+@media (min-width: 576px) {
+    .pl-range-list:has(> li:nth-child(5)) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 .pl-range-list li {
     position: relative;
-    padding-left: 18px;
-    font-size: 14px;
-    line-height: 24px;
+    padding-left: 16px;
+    font-size: 13.5px;
+    line-height: 20px;
     color: var(--text);
 }
 
