@@ -950,7 +950,7 @@ section.section-pad.certifications-section .container .section-header h2 {
         background-size: 118px;
         position: absolute;
         right: 18%;
-        margin-top: -27px;
+        /* margin-top: -27px; */
         webkit-transform: scaleX(-1);
         transform: scaleX(-1);
     }

@@ -1,21 +1,1243 @@
-<!DOCTYPE html> <html lang="en"> <head>
-    <script>(function(){var f=["product-category","product","blogs","global-presence"];var p=location.pathname;var s=p.split("/").filter(Boolean);var i=s.findIndex(function(x){return f.indexOf(x)!==-1;});var b=i!==-1?(i>0?"/"+s.slice(0,i).join("/")+"/":"/"):(p.endsWith("/")?p:p.replace(/[^\/]*$/,""));var el=document.createElement("base");el.href=b;document.head.appendChild(el);window.BO_BASE_URL=b;})();</script>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Why Us - Bo International</title>     <link rel="preconnect" href="https://fonts.googleapis.com">     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">         <link rel="stylesheet" href="assets/css/base.css">
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>(function () { var f = ["product-category", "product", "blogs", "global-presence"]; var p = location.pathname; var s = p.split("/").filter(Boolean); var i = s.findIndex(function (x) { return f.indexOf(x) !== -1; }); var b = i !== -1 ? (i > 0 ? "/" + s.slice(0, i).join("/") + "/" : "/") : (p.endsWith("/") ? p : p.replace(/[^\/]*$/, "")); var el = document.createElement("base"); el.href = b; document.head.appendChild(el); window.BO_BASE_URL = b; })();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Choose LBH International | Cosmetic Manufacturing</title>
+    <meta name="description"
+        content="Discover why brands choose LBH International for private label cosmetics, custom formulations, third-party manufacturing, packaging and quality control.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
     <link rel="stylesheet" href="assets/css/header-footer.css">
     <link rel="stylesheet" href="assets/css/sections.css">
     <link rel="stylesheet" href="assets/css/pages.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
-</head> <body data-base-url="/bointernational-html/">  <header class="site-header " id="siteHeader">     <div class="container header-inner">         <button type="button" class="hamburger-btn" id="mobileMenuToggle" aria-label="Toggle navigation" aria-expanded="false">             <span class="hamburger-icon">☰</span>         </button>          <a href="./" class="brand-logo" aria-label="Bo International Home">             <img src="assets/images/logos/logo.png" alt="Bo International's Logo" width="69" height="69">         </a>          <nav class="desktop-nav" aria-label="Primary Navigation">             <ul class="nav-list">                 <li class="">                     <a href="./">Home</a>                 </li>                 <li class="has-dropdown ">                     <a href="javascript:void(0);" class="dropdown-trigger">Services <span class="caret">▾</span></a>                     <ul class="dropdown-menu">                         <li><a href="private-label-third-party-cosmetic-manufacturer">Private Label</a></li>                         <li><a href="contract-manufacturing">Contract Manufacturing</a></li>                         <li><a href="custom-formulation">Custom Formulation</a></li>                     </ul>                 </li>                 <li class="has-dropdown ">                     <a href="products" class="dropdown-trigger">Categories <span class="caret">▾</span></a>                     <ul class="dropdown-menu dropdown-menu-grid">
+    <style>
+        .wu-lead {
+            font-size: 16px;
+            line-height: 26px;
+            color: var(--text);
+            max-width: 820px;
+            margin: 0 auto 14px;
+        }
+
+        .wu-intro-box {
+            max-width: 860px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .wu-intro-box p {
+            font-size: 15.5px;
+            line-height: 26px;
+            color: var(--text);
+            margin: 0 0 14px;
+        }
+
+        .wu-subhead {
+            color: var(--green-dark);
+            font-size: 18px;
+            font-weight: 700;
+            margin: 0 0 16px;
+        }
+
+        .wu-btn-wrap {
+            margin-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            justify-content: center;
+        }
+
+        .wu-btn-outline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 28px;
+            border-radius: 999px;
+            border: 2px solid var(--green-dark);
+            color: var(--green-dark);
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .wu-btn-outline:hover {
+            background: var(--green-dark);
+            color: #fff;
+        }
+
+        .wu-list-2col {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 24px;
+            margin-top: 16px;
+        }
+
+        .wu-table-wrap {
+            max-width: 820px;
+            margin: 28px auto 0;
+            background: #fff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e7ece3;
+        }
+
+        .wu-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .wu-table th {
+            background: var(--green-dark);
+            color: #fff;
+            text-align: left;
+            padding: 14px 22px;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .wu-table td {
+            padding: 13px 22px;
+            font-size: 14.5px;
+            border-bottom: 1px solid #eef2ea;
+            color: var(--dark);
+        }
+
+        .wu-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .wu-table tr:nth-child(even) td {
+            background: #fafcf8;
+        }
+
+        .wu-table td:last-child {
+            font-weight: 700;
+            color: var(--green-dark);
+        }
+
+        .wu-cards-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+
+        .wu-cards-4 {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .wu-cards-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 28px;
+        }
+
+        .wu-card {
+            background: #fff;
+            border: 1px solid #e6ece1;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+        }
+
+        .bg-soft .wu-card {
+            background: #fff;
+        }
+
+        .wu-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--dark);
+            margin: 0 0 10px;
+        }
+
+        .wu-card p {
+            font-size: 14px;
+            line-height: 22px;
+            color: var(--text);
+            margin: 0 0 10px;
+        }
+
+        .wu-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .wu-step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--green-dark);
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .wu-tests-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px 18px;
+            margin-top: 16px;
+        }
+
+        .wu-cta-box {
+            background: linear-gradient(135deg, #1b2419 0%, #2b3a27 100%);
+            color: #fff;
+            border-radius: 18px;
+            padding: 48px 36px;
+            text-align: center;
+        }
+
+        .wu-cta-box h2 {
+            color: #fff;
+            margin: 0 0 14px;
+        }
+
+        .wu-cta-box p {
+            color: rgba(255, 255, 255, 0.88);
+            max-width: 720px;
+            margin: 0 auto 12px;
+            font-size: 15.5px;
+            line-height: 25px;
+        }
+
+        .wu-cta-box .wu-btn-outline {
+            border-color: #fff;
+            color: #fff;
+        }
+
+        .wu-cta-box .wu-btn-outline:hover {
+            background: #fff;
+            color: var(--dark);
+        }
+
+        .wu-quote-card {
+            max-width: 860px;
+            margin: 28px auto 0;
+            background: #fff;
+            border-radius: 16px;
+            padding: 34px;
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e6ece1;
+        }
+
+        .wu-quote-card .quote-grid-form {
+            gap: 14px;
+        }
+
+        .wu-split-img {
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+        }
+
+        .wu-split-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        @media (max-width: 991px) {
+
+            .wu-cards-3,
+            .wu-cards-4,
+            .wu-tests-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .wu-cards-3,
+            .wu-cards-4,
+            .wu-cards-2,
+            .wu-list-2col,
+            .wu-tests-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .wu-cta-box {
+                padding: 34px 20px;
+            }
+
+            .wu-quote-card {
+                padding: 22px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body data-base-url="/bointernational-html/">
+    <header class="site-header " id="siteHeader">
+        <div class="container header-inner"> <button type="button" class="hamburger-btn" id="mobileMenuToggle"
+                aria-label="Toggle navigation" aria-expanded="false"> <span class="hamburger-icon">☰</span> </button> <a
+                href="./" class="brand-logo" aria-label="LBH International Home"> <img
+                    src="assets/images/logos/logo.png" alt="LBH International's Logo" width="69" height="69"> </a>
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li class=""> <a href="./">Home</a> </li>
+                    <li class="has-dropdown "> <a href="javascript:void(0);" class="dropdown-trigger">Services <span
+                                class="caret">▾</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="private-label-third-party-cosmetic-manufacturer">Private Label</a></li>
+                            <li><a href="contract-manufacturing">Contract Manufacturing</a></li>
+                            <li><a href="custom-formulation">Custom Formulation</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown "> <a href="products" class="dropdown-trigger">Categories <span
+                                class="caret">▾</span></a>
+                        <ul class="dropdown-menu dropdown-menu-grid">
                             <li><a href="product-category/skincare">Skin Care</a></li>
                             <li><a href="product-category/haircare">Hair Care</a></li>
                             <li><a href="product-category/mens-grooming">Men's Grooming</a></li>
                             <li><a href="product-category/bath-and-shower">Bath &amp; Shower</a></li>
                             <li><a href="product-category/intimate-care">Intimate Care</a></li>
                             <li><a href="product-category/ayurvedic-products">Ayurvedic Products</a></li>
-                        </ul>                 </li>                 <li class="">                     <a href="products">Products</a>                 </li>                 <li class="has-dropdown active">                     <a href="javascript:void(0);" class="dropdown-trigger">Company <span class="caret">▾</span></a>                     <ul class="dropdown-menu">                         <li><a href="about">About Us</a></li>                         <li><a href="why-us">Why Us</a></li>                         <li><a href="careers">Career</a></li>                         <li><a href="gallery">Gallery</a></li>                         <li><a href="events">Events</a></li>                         <li><a href="faqs">FAQs</a></li>                         <li><a href="certifications">Certifications</a></li>                         <li><a href="blogs/news">News &amp; Media</a></li>                         <li><a href="https://bointernational.net/wp-content/uploads/2025/03/Colour-Cosmetics-Catalogue.pdf" target="_blank" rel="noopener">Colour Cosmetics Catalogue</a></li>                         <li><a href="https://bointernational.net/wp-content/uploads/2025/08/Perfume-Catalogue.pdf" target="_blank" rel="noopener">Perfume Catalogue</a></li>                         <li><a href="https://bointernational.net/wp-content/uploads/2023/07/BO-International-Brochure.pdf" target="_blank" rel="noopener">Personal Care Catalogue</a></li>                     </ul>                 </li>                 <li class="">                     <a href="contact-us">Contact Us</a>                 </li>                 <li class="has-dropdown ">                     <a href="javascript:void(0);" class="dropdown-trigger">Blogs <span class="caret">▾</span></a>                     <ul class="dropdown-menu">                         <li><a href="blogs/category/business">Business</a></li>                         <li><a href="blogs/category/cosmetics">Cosmetics</a></li>                         <li><a href="blogs/category/skincare-tips">Skincare Tips</a></li>                         <li><a href="blogs/category/trends-insights">Trends &amp; Insights</a></li>                         <li><a href="blogs/category/compare-choose">Compare &amp; Choose</a></li>                         <li><a href="blogs/category/certificate">Certificate</a></li>                     </ul>                 </li>             </ul>         </nav>          <div class="header-actions">             <a href="tel:+919311646267" class="header-call-btn">Call : +91 9311646267</a>             <a href="search" class="header-search-btn" aria-label="Search">                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>             </a>         </div>     </div>      <!-- Mobile Accordion Drawer -->     <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">         <ul class="mobile-nav-list">             <li><a href="./">Home</a></li>             <li class="mobile-accordion">                 <button type="button" class="mobile-acc-btn">Services <span>▾</span></button>                 <ul class="mobile-sublist">                     <li><a href="private-label-third-party-cosmetic-manufacturer">Private Label</a></li>                     <li><a href="contract-manufacturing">Contract Manufacturing</a></li>                     <li><a href="custom-formulation">Custom Formulation</a></li>                 </ul>             </li>             <li class="mobile-accordion">                 <button type="button" class="mobile-acc-btn">Categories <span>▾</span></button>                 <ul class="mobile-sublist">
+                        </ul>
+                    </li>
+                    <li class=""> <a href="products">Products</a> </li>
+                    <li class="has-dropdown active"> <a href="javascript:void(0);" class="dropdown-trigger">Company
+                            <span class="caret">▾</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about">About Us</a></li>
+                            <li><a href="why-us">Why Us</a></li>
+                            <li><a href="careers">Career</a></li>
+                            <li><a href="gallery">Gallery</a></li>
+                            <li><a href="events">Events</a></li>
+                            <li><a href="faqs">FAQs</a></li>
+                            <li><a href="certifications">Certifications</a></li>
+                            <li><a href="blogs/news">News &amp; Media</a></li>
+                            <li><a href="https://bointernational.net/wp-content/uploads/2025/03/Colour-Cosmetics-Catalogue.pdf"
+                                    target="_blank" rel="noopener">Colour Cosmetics Catalogue</a></li>
+                            <li><a href="https://bointernational.net/wp-content/uploads/2025/08/Perfume-Catalogue.pdf"
+                                    target="_blank" rel="noopener">Perfume Catalogue</a></li>
+                            <li><a href="https://bointernational.net/wp-content/uploads/2023/07/BO-International-Brochure.pdf"
+                                    target="_blank" rel="noopener">Personal Care Catalogue</a></li>
+                        </ul>
+                    </li>
+                    <li class=""> <a href="contact-us">Contact Us</a> </li>
+                    <li class="has-dropdown "> <a href="javascript:void(0);" class="dropdown-trigger">Blogs <span
+                                class="caret">▾</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="blogs/category/business">Business</a></li>
+                            <li><a href="blogs/category/cosmetics">Cosmetics</a></li>
+                            <li><a href="blogs/category/skincare-tips">Skincare Tips</a></li>
+                            <li><a href="blogs/category/trends-insights">Trends &amp; Insights</a></li>
+                            <li><a href="blogs/category/compare-choose">Compare &amp; Choose</a></li>
+                            <li><a href="blogs/category/certificate">Certificate</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header-actions"> <a href="tel:+919311646267" class="header-call-btn">Call : +91 9311646267</a>
+                <a href="search" class="header-search-btn" aria-label="Search"> <svg width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg> </a>
+            </div>
+        </div> <!-- Mobile Accordion Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+            <ul class="mobile-nav-list">
+                <li><a href="./">Home</a></li>
+                <li class="mobile-accordion"> <button type="button" class="mobile-acc-btn">Services
+                        <span>▾</span></button>
+                    <ul class="mobile-sublist">
+                        <li><a href="private-label-third-party-cosmetic-manufacturer">Private Label</a></li>
+                        <li><a href="contract-manufacturing">Contract Manufacturing</a></li>
+                        <li><a href="custom-formulation">Custom Formulation</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-accordion"> <button type="button" class="mobile-acc-btn">Categories
+                        <span>▾</span></button>
+                    <ul class="mobile-sublist">
                         <li><a href="product-category/skincare">Skin Care</a></li>
                         <li><a href="product-category/haircare">Hair Care</a></li>
                         <li><a href="product-category/mens-grooming">Men's Grooming</a></li>
                         <li><a href="product-category/bath-and-shower">Bath &amp; Shower</a></li>
                         <li><a href="product-category/intimate-care">Intimate Care</a></li>
                         <li><a href="product-category/ayurvedic-products">Ayurvedic Products</a></li>
-                    </ul>             </li>             <li><a href="products">Products</a></li>             <li class="mobile-accordion">                 <button type="button" class="mobile-acc-btn">Company <span>▾</span></button>                 <ul class="mobile-sublist">                     <li><a href="about">About Us</a></li>                     <li><a href="why-us">Why Us</a></li>                     <li><a href="careers">Career</a></li>                     <li><a href="gallery">Gallery</a></li>                     <li><a href="events">Events</a></li>                     <li><a href="faqs">FAQs</a></li>                     <li><a href="certifications">Certifications</a></li>                     <li><a href="blogs/news">News &amp; Media</a></li>                 </ul>             </li>             <li><a href="contact-us">Contact Us</a></li>             <li><a href="clients">Clients</a></li>             <li class="mobile-accordion">                 <button type="button" class="mobile-acc-btn">Blogs <span>▾</span></button>                 <ul class="mobile-sublist">                     <li><a href="blogs/category/business">Business</a></li>                     <li><a href="blogs/category/cosmetics">Cosmetics</a></li>                     <li><a href="blogs/category/skincare-tips">Skincare Tips</a></li>                     <li><a href="blogs/category/trends-insights">Trends &amp; Insights</a></li>                     <li><a href="blogs/category/compare-choose">Compare &amp; Choose</a></li>                     <li><a href="blogs/category/certificate">Certificate</a></li>                 </ul>             </li>         </ul>     </div> </header> <main id="mainContent"> <section class="inner-hero" style="background-image: url('assets/images/banners/why-uspage-banner.jpg');">     <div class="hero-overlay"></div>     <div class="container hero-content">         <h1>WHY WORK WITH US ?</h1>         <p>Welcome to Bo International, your premier partner in private label cosmetics manufacturing. Our state-of-the-art facilities, combined with a team of skilled experts, enable us to turn your vision into reality.</p>         <button type="button" class="btn-submit-primary js-open-quote-modal">Submit Enquiry</button>     </div> </section>  <section class="section-pad">     <div class="container">         <div class="section-header text-center">             <h2>Our Consistency</h2>         </div>         <div class="consistency-grid-3">             <div class="consistency-card"><img src="assets/images/icons/c1.png" alt="Satisfied Clients"><h3>Satisfied Clients</h3><p>Our client satisfaction rate is 100%. We get inspired by our clients who are happy with our services and work harder!</p></div>             <div class="consistency-card"><img src="assets/images/icons/c2.png" alt="Countries Served"><h3>Countries Served</h3><p>We serve 50+ countries currently and aim to be a global leader in the private label industry.</p></div>             <div class="consistency-card"><img src="assets/images/icons/c3.png" alt="Production Capacity"><h3>Production Capacity</h3><p>Our capacity to fill 5000+ tubes and 3000+ bottles everyday helps us fulfill bulk manufacturing with ease.</p></div>             <div class="consistency-card"><img src="assets/images/icons/c4.png" alt="Manufacturing Area"><h3>Manufacturing Area</h3><p>We have set up a large 1,30,000 sq. ft. manufacturing facility to manage bulk manufacturing seamlessly.</p></div>             <div class="consistency-card"><img src="assets/images/icons/c5.png" alt="Dedicated Employees"><h3>Dedicated Employees</h3><p>Our 250+ dedicated employees are our strength, delivering top-notch services to our clients.</p></div>             <div class="consistency-card"><img src="assets/images/icons/c6.png" alt="Instant Response"><h3>Instant Response to Customers</h3><p>Our support team is trained to offer an immediate response and dedicated account management.</p></div>         </div>     </div> </section>  <section class="section-pad bg-soft">     <div class="container split-2col">         <div class="split-media">             <img src="assets/images/common/manufacture-lt.jpg" alt="Manufacturing Potential" loading="lazy">         </div>         <div class="split-body">             <h2>Our Manufacturing Potential</h2>             <ul class="check-bullet-list">                 <li>GMP certified</li>                 <li>Fully-automatic Manufacturing Vessels</li>                 <li>Highly qualified manufacturing chemists</li>                 <li>4000 KGs per day production capacity</li>                 <li>7,50,000 tube-filling capacity</li>                 <li>30,00,000 bottle-filling capacity</li>                 <li>1,30,000 sq ft Production Area</li>                 <li>Cold-press Oil Machines &amp; Steam Distillation Machines</li>                 <li>In-house DM Water Plant</li>             </ul>         </div>     </div> </section>  <section class="section-pad">     <div class="container">         <div class="section-header text-center">             <h2>Research &amp; Development</h2>         </div>         <div class="facilities-grid-4">             <div class="facility-card"><img src="assets/images/common/Microbiological-Lab.jpg" alt="In-House Microbiological Lab"><h3>In-House Microbiological Lab</h3></div>             <div class="facility-card"><img src="assets/images/common/Cosmetic-Formulation.jpg" alt="Cosmetic Formulation"><h3>Cosmetic Formulation</h3></div>             <div class="facility-card"><img src="assets/images/common/Infrastructure.jpg" alt="Infrastructure"><h3>Infrastructure</h3></div>             <div class="facility-card"><img src="assets/images/common/Micro-Testing.jpg" alt="Micro Testing"><h3>Micro Testing</h3></div>         </div>     </div> </section>  <section class="section-pad certifications-section">     <div class="container">         <div class="section-header text-center">             <h2>Certifications</h2>         </div>          <div class="cert-split-grid">             <div class="cert-logos-grid-3x3">                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-3.jpg" alt="GMP Certified" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-2.jpg" alt="HALAL Certified" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-4.jpg" alt="KOSHER Certified" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-5.jpg" alt="HACCP Certified" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-6.jpg" alt="ISO 9001:2015" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/intertek.png" alt="Intertek" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-7.jpg" alt="FSSAI Approved" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-9.jpg" alt="SMETA" loading="lazy">                     </div>                                     <div class="cert-logo-box">                         <img src="assets/images/logos/cert-81.jpg" alt="FDA Registered" loading="lazy">                     </div>                             </div>              <div class="cert-copy">                 <p>At BO International, quality is at the heart of everything we manufacture. Our commitment to advanced manufacturing practices, stringent quality control, and internationally recognized standards reflects our dedication to delivering reliable beauty, personal care, healthcare, and wellness products.<br><br> From carefully selected raw materials and research-driven formulations to advanced production and final packaging, every stage of our manufacturing process is designed with a focus on product safety, consistency, and performance.<br><br> We strive to meet evolving industry requirements and global quality standards, empowering brands to bring exceptional products to market with confidence. Our commitment to continuous improvement, responsible manufacturing, and quality assurance forms the foundation of long-term business partnerships.</p>             </div>         </div>     </div> </section> </main>  <footer class="site-footer">     <div class="footer-top-bar">         <div class="container footer-top-inner">             <div class="footer-brand">                 <img src="assets/images/logos/logo.png" alt="Bo International" width="72" height="72">                 <span>Bo International</span>             </div>             <form class="newsletter-form js-ajax-form" action="#" method="post">                 <input type="email" name="email" placeholder="Your email address" required autocomplete="email">                 <button type="submit" class="btn-green-pill">SIGN UP</button>                 <span class="form-feedback" aria-live="polite"></span>             </form>         </div>     </div>      <div class="footer-main">         <div class="container footer-grid">             <div class="footer-col">                 <h4>Contact &amp; Addresses</h4>                 <p><strong>Corporate Address:</strong><br>870, JMG Tower, Phase V, Udyog Vihar, Sector 19, Gurugram, Haryana, India - 122016</p>                 <p><strong>Warehouse Address:</strong><br>Plot No 1A, Street No-2, Sec 4, Model Economic Township, Jhajjar, Haryana, India - 124103</p>                 <p><strong>Email:</strong> <a href="mailto:info@bointernational.net">info@bointernational.net</a></p>                 <p><strong>Phone:</strong> <a href="tel:+919311646267">+91 9311646267</a></p>                 <p><strong>Timings:</strong> 10:00 am to 7:00 pm (Mon-Sat)</p>             </div>              <div class="footer-col">                 <h4>Global Presence</h4>                 <ul class="footer-links">                     <li><a href="global-presence/private-label-cosmetics-usa">USA</a></li>                     <li><a href="global-presence/private-label-cosmetics-uk">UK</a></li>                     <li><a href="global-presence/private-label-cosmetics-turkey">TURKEY</a></li>                     <li><a href="global-presence/private-label-cosmetics-malaysia">MALAYSIA</a></li>                     <li><a href="global-presence/private-label-cosmetics-uae">UAE</a></li>                 </ul>             </div>              <div class="footer-col">                 <h4>Products</h4>                 <ul class="footer-links">                     <li><a href="product-category/skincare">SKIN CARE</a></li>                     <li><a href="product-category/haircare">HAIR CARE</a></li>                     <li><a href="product-category/mens-grooming">MEN'S GROOMING</a></li>                     <li><a href="product-category/bath-and-shower">BATH &amp; SHOWER</a></li>                     <li><a href="product-category/perfumes">PERFUMES</a></li>                     <li><a href="products">EXPLORE MORE</a></li>                 </ul>             </div>              <div class="footer-col">                 <h4>Services</h4>                 <ul class="footer-links">                     <li><a href="private-label-third-party-cosmetic-manufacturer">PRIVATE LABEL</a></li>                     <li><a href="contract-manufacturing">CONTRACT MANUFACTURING</a></li>                     <li><a href="custom-formulation">CUSTOM FORMULATION</a></li>                     <li><a href="https://www.bointernational.net/wp-content/uploads/2023/07/BO-International-Brochure.pdf" target="_blank" rel="noopener">PRODUCT BROCHURE</a></li>                     <li><a href="https://www.bointernational.net/wp-content/uploads/2025/08/Perfume-Catalogue.pdf" target="_blank" rel="noopener">PERFUME CATALOGUE</a></li>                 </ul>             </div>         </div>          <div class="container footer-bottom-meta">             <div class="policy-links">                 <a href="privacy-policy">Privacy Policy</a>                 <span>|</span>                 <a href="terms-and-condition">Terms &amp; Conditions</a>                 <span>|</span>                 <a href="disclaimer">Disclaimer</a>             </div>             <div class="social-links">                 <span>Follow Us:</span>                 <a href="https://www.linkedin.com/company/bo-international/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>                 <a href="https://www.facebook.com/bointernationalonline" target="_blank" rel="noopener" aria-label="Facebook">f</a>                 <a href="https://www.instagram.com/bointernationl" target="_blank" rel="noopener" aria-label="Instagram">ig</a>                 <a href="https://www.youtube.com/channel/UCxbCe1g2O8BVQfcl_1Wxsog" target="_blank" rel="noopener" aria-label="YouTube">yt</a>             </div>         </div>     </div>      <div class="copyright-bar">         <div class="container">             <p>Copyright 2026 Lebroid Health Care. All Rights Reserved</p>         </div>     </div> </footer>  <!-- Floating WhatsApp Widget --> <a href="https://api.whatsapp.com/send/?phone=919311355863" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">     <img src="assets/images/icons/whatsapp-icon.png" alt="Whatsapp Icon" width="56" height="56"> </a>  <!-- Sticky Vertical Request Free Quote Tab --> <button type="button" class="sticky-quote-tab js-open-quote-modal">Request Free Quote</button>  <!-- Global Slide-Out / Modal Quote Drawer --> <div class="modal-overlay" id="quoteModal" aria-hidden="true" role="dialog" aria-labelledby="quoteModalTitle">     <div class="modal-card">         <button type="button" class="modal-close js-close-modal" aria-label="Close Quote Modal">&times;</button>         <h3 id="quoteModalTitle">Request Free Quote</h3>         <p>Share your requirements and our formulation experts will get back to you within 24 hours.</p>         <form class="quote-grid-form js-ajax-form" action="#" method="post">             <div class="form-row-2">                 <input type="text" name="first_name" placeholder="First Name*" required autocomplete="given-name">                 <input type="text" name="last_name" placeholder="Last Name*" required autocomplete="family-name">             </div>             <div class="form-row-2">                 <input type="email" name="email" placeholder="Email*" required autocomplete="email">                 <input type="tel" name="phone" placeholder="Phone*" required autocomplete="tel">             </div>             <div class="form-row-2">                 <input type="text" name="company" placeholder="Company" autocomplete="organization">                 <select name="product_name">                     <option value="">Select Product</option>                     <option>Skin Care Range</option>                     <option>Hair Care Range</option>                     <option>Men's Grooming</option>                     <option>Baby Care Range</option>                     <option>Hygiene</option>                     <option>Bath &amp; Shower</option>                     <option>Oral Care</option>                     <option>Soap Making Supplies</option>                     <option>Cosmetic Raw Ingredients</option>                     <option>Other</option>                 </select>             </div>             <div class="form-row-2">                 <select name="country">                     <option value="">Select Country</option>                     <option>India</option>                     <option>United States</option>                     <option>United Kingdom</option>                     <option>United Arab Emirates</option>                     <option>Malaysia</option>                     <option>Turkey</option>                     <option>Canada</option>                     <option>Australia</option>                     <option>Other</option>                 </select>                 <select name="order_quantity">                     <option value="">Select Order Quantity</option>                     <option>2000 to 5000 pcs</option>                     <option>5000 to 9000 pcs</option>                     <option>More than 10000 pcs</option>                 </select>             </div>             <select name="brand_type">                 <option value="">Brand Type</option>                 <option>I have an existing brand</option>                 <option>I am starting a new brand</option>             </select>             <textarea name="enquiry" rows="3" placeholder="Enquiry*" required></textarea>             <button type="submit" class="btn-submit-primary">Submit Request</button>             <div class="form-feedback" aria-live="polite"></div>         </form>     </div> </div>  <!-- Lightbox Modal for Certificates & Gallery --> <div class="modal-overlay" id="lightboxModal" aria-hidden="true" role="dialog">     <div class="lightbox-card">         <button type="button" class="modal-close js-close-modal" aria-label="Close Lightbox">&times;</button>         <img src="" alt="" id="lightboxImg">         <p id="lightboxCaption"></p>     </div> </div>  <script src="assets/js/config.js"></script><script src="assets/js/main.js"></script> </body> </html>
+                    </ul>
+                </li>
+                <li><a href="products">Products</a></li>
+                <li class="mobile-accordion"> <button type="button" class="mobile-acc-btn">Company
+                        <span>▾</span></button>
+                    <ul class="mobile-sublist">
+                        <li><a href="about">About Us</a></li>
+                        <li><a href="why-us">Why Us</a></li>
+                        <li><a href="careers">Career</a></li>
+                        <li><a href="gallery">Gallery</a></li>
+                        <li><a href="events">Events</a></li>
+                        <li><a href="faqs">FAQs</a></li>
+                        <li><a href="certifications">Certifications</a></li>
+                        <li><a href="blogs/news">News &amp; Media</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact-us">Contact Us</a></li>
+                <li><a href="clients">Clients</a></li>
+                <li class="mobile-accordion"> <button type="button" class="mobile-acc-btn">Blogs <span>▾</span></button>
+                    <ul class="mobile-sublist">
+                        <li><a href="blogs/category/business">Business</a></li>
+                        <li><a href="blogs/category/cosmetics">Cosmetics</a></li>
+                        <li><a href="blogs/category/skincare-tips">Skincare Tips</a></li>
+                        <li><a href="blogs/category/trends-insights">Trends &amp; Insights</a></li>
+                        <li><a href="blogs/category/compare-choose">Compare &amp; Choose</a></li>
+                        <li><a href="blogs/category/certificate">Certificate</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <main id="mainContent">
+        <!-- Hero Banner -->
+        <section class="inner-hero" style="background-image: url('assets/images/banners/why-uspage-banner.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>WHY WORK WITH US ?</h1>
+                <p>LBH International is your trusted partner for third party and private label manufacturing. With a
+                    focus
+                    on quality, safety, and consistency, we deliver reliable cosmetic, skincare, and personal care
+                    products that meet market needs.</p>
+                <button type="button" class="btn-submit-primary js-open-quote-modal">Submit Enquiry &rarr;</button>
+            </div>
+        </section>
+
+        <!-- Section 1: Why Choose LBH International? -->
+        <section class="section-pad">
+            <div class="container wu-intro-box">
+                <div class="section-header text-center">
+                    <h2>Why Choose LBH International?</h2>
+                </div>
+                <p class="wu-subhead">Your Product Idea. Our Manufacturing Expertise.</p>
+                <p>Every brand starts with an idea. It could be a skincare product you have always wanted to create, a
+                    haircare formulation your customers have been asking for, or an entirely new personal care range.
+                </p>
+                <p>At LBH International, we help you bring that idea to life. From selecting ingredients and developing
+                    formulations to manufacturing, packaging, and dispatch, we work closely with you at every stage.</p>
+                <p>Whether you are launching your first product or expanding an established brand, our approach is built
+                    around understanding your requirements, maintaining product consistency, and building a lasting
+                    business relationship.</p>
+                <div class="wu-btn-wrap">
+                    <button type="button" class="btn-submit-primary js-open-quote-modal">Discuss Your
+                        Requirements</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: What Makes Us Different? -->
+        <section class="section-pad bg-soft">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>What Makes Us Different?</h2>
+                    <p class="wu-lead">Choosing a manufacturing partner is an important decision for any brand. The
+                        quality of your products, your delivery schedules, and even the experience your customers have
+                        depend on how well your manufacturing partner understands your business.</p>
+                    <p class="wu-lead">Here is what you can expect when you work with LBH International.</p>
+                </div>
+                <div class="consistency-grid-3">
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c1.png" alt="Client Satisfaction">
+                        <h3>Client Satisfaction</h3>
+                        <p>We take the time to understand your expectations, listen to your feedback and make
+                            improvements wherever needed. Our goal is to build relationships that continue well beyond
+                            the first order.</p>
+                    </div>
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c2.png" alt="Market Reach">
+                        <h3>Market Reach</h3>
+                        <p>We work with brands catering to different markets and customer preferences. Our team helps
+                            align formulations, packaging and product specifications with the requirements of your
+                            target
+                            audience.</p>
+                    </div>
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c3.png" alt="Production Capacity">
+                        <h3>Production Capacity</h3>
+                        <p>From initial product launches to larger repeat orders, we plan production around your
+                            business requirements. Our manufacturing approach allows us to accommodate growing demand
+                            while maintaining consistency across batches.</p>
+                    </div>
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c4.png" alt="Manufacturing Infrastructure">
+                        <h3>Manufacturing Infrastructure</h3>
+                        <p>Our manufacturing setup brings together formulation, processing, filling and packaging
+                            operations. Each stage is organised to support efficient production, proper material
+                            handling and consistent product quality.</p>
+                    </div>
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c5.png" alt="Experienced Professionals">
+                        <h3>Experienced Professionals</h3>
+                        <p>Behind every product is a team of people who understand ingredients, formulations, production
+                            and quality. Our professionals work together to address practical challenges and deliver
+                            products that match your approved specifications.</p>
+                    </div>
+                    <div class="consistency-card">
+                        <img src="assets/images/icons/c6.png" alt="Responsive Customer Support">
+                        <h3>Responsive Customer Support</h3>
+                        <p>We understand how important timely communication is when you are planning a product launch.
+                            Our team keeps you informed about samples, approvals, production progress and dispatch
+                            schedules.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Our Manufacturing Capabilities -->
+        <section class="section-pad">
+            <div class="container split-2col">
+                <div class="split-media wu-split-img">
+                    <img src="assets/images/services/why-us1.png" alt="LBH International Automated Production Line"
+                        loading="lazy">
+                </div>
+                <div class="split-body">
+                    <h2>Our Manufacturing Capabilities</h2>
+                    <p>At LBH International, we understand that every product has its own manufacturing requirements. A
+                        lightweight facial serum, a thick body butter and a herbal shampoo require different
+                        formulations, processing methods and packaging solutions.</p>
+                    <p>Our manufacturing services are designed to accommodate these differences while giving brands the
+                        flexibility to develop products suited to their business goals.</p>
+                    <h3 style="margin: 20px 0 8px; font-size: 18px;">Our Manufacturing Expertise Includes</h3>
+                    <ul class="check-bullet-list wu-list-2col">
+                        <li>Private Label Manufacturing</li>
+                        <li>Third-Party Manufacturing</li>
+                        <li>Contract Manufacturing</li>
+                        <li>Custom Product Formulation</li>
+                        <li>Cosmetic and Personal Care Manufacturing</li>
+                        <li>Herbal and Botanical Product Development</li>
+                        <li>Ingredient Selection and Sourcing</li>
+                        <li>Product Sampling and Development</li>
+                        <li>Bulk Manufacturing</li>
+                        <li>Product Filling and Packaging</li>
+                        <li>Quality Control and Product Evaluation</li>
+                        <li>Labelling and Packaging Support</li>
+                        <li>Inventory and Dispatch Management</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Manufacturing at a Glance -->
+        <section class="section-pad bg-soft">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Manufacturing at a Glance</h2>
+                    <p class="wu-lead">Our manufacturing capabilities support brands at different stages of growth, from
+                        their first commercial batch to regular large-volume production.</p>
+                </div>
+                <div class="wu-table-wrap">
+                    <table class="wu-table">
+                        <thead>
+                            <tr>
+                                <th>Manufacturing Details</th>
+                                <th>Capacity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Manufacturing Facility Area</td>
+                                <td>1,30,000 Sq. Ft.</td>
+                            </tr>
+                            <tr>
+                                <td>Daily Production Capacity</td>
+                                <td>4,000 KG</td>
+                            </tr>
+                            <tr>
+                                <td>Bottle Filling Capacity</td>
+                                <td>3,000+ Units/Day</td>
+                            </tr>
+                            <tr>
+                                <td>Tube Filling Capacity</td>
+                                <td>5,000+ Units/Day</td>
+                            </tr>
+                            <tr>
+                                <td>Products Developed</td>
+                                <td>1,000+</td>
+                            </tr>
+                            <tr>
+                                <td>Brands Served</td>
+                                <td>500+</td>
+                            </tr>
+                            <tr>
+                                <td>Countries Served</td>
+                                <td>50+</td>
+                            </tr>
+                            <tr>
+                                <td>Experienced Professionals</td>
+                                <td>250+</td>
+                            </tr>
+                            <tr>
+                                <td>Years of Experience</td>
+                                <td>10+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Research & Development -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="split-2col" style="margin-bottom: 36px;">
+                    <div class="split-body">
+                        <h2>Research &amp; Development</h2>
+                        <p>A good product begins with understanding how people will actually use it. Customers notice
+                            how quickly a serum absorbs, how a shampoo feels after rinsing and whether a moisturiser
+                            leaves their skin feeling comfortable throughout the day.</p>
+                        <p>At LBH International, these everyday experiences play an important role in our product
+                            development process. We bring together ingredient knowledge, formulation expertise and
+                            practical product evaluation to develop products around your customers' needs.</p>
+                    </div>
+                    <div class="split-media wu-split-img">
+                        <img src="assets/images/services/why-us2.png"
+                            alt="LBH International Research and Development Lab" loading="lazy">
+                    </div>
+                </div>
+                <div class="wu-cards-3">
+                    <div class="wu-card">
+                        <h3>Custom Formulation Development</h3>
+                        <p>Your brand should have products that reflect its own identity. Our formulation team works
+                            with
+                            you to develop products based on your preferred ingredients, texture, fragrance, appearance
+                            and price range.</p>
+                        <p>Whether you have a detailed formulation brief or just a basic product concept, we help you
+                            explore suitable options and refine the product through sample evaluations.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Ingredient Research &amp; Selection</h3>
+                        <p>Choosing the right ingredients involves understanding how they work together within a
+                            formulation. We consider ingredient compatibility, stability, intended use and overall
+                            product characteristics before finalising the composition.</p>
+                        <p>Our approach also takes your target audience, brand positioning and manufacturing budget into
+                            account.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Product Sampling &amp; Development</h3>
+                        <p>Samples give you the opportunity to experience your product before it enters commercial
+                            production. You can evaluate its texture, fragrance, consistency, appearance and ease of
+                            application.</p>
+                        <p>Based on your feedback, we refine the formulation and work towards a sample that meets your
+                            expectations.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Microbiological Evaluation</h3>
+                        <p>Microbiological evaluation is an important part of assessing the quality of cosmetic and
+                            personal care products. Relevant testing helps identify unwanted microbial contamination and
+                            evaluate whether a product meets its applicable microbiological specifications.</p>
+                        <p>The testing requirements are determined according to the formulation, product category and
+                            intended use.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Stability &amp; Compatibility Testing</h3>
+                        <p>A product should maintain its intended characteristics throughout its expected shelf life.
+                            Stability evaluation helps assess changes in colour, fragrance, texture, pH and consistency
+                            under different storage conditions.</p>
+                        <p>Packaging compatibility is also considered to understand how the formulation interacts with
+                            its
+                            container over time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Our Manufacturing Infrastructure -->
+        <section class="section-pad bg-soft">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Our Manufacturing Infrastructure</h2>
+                    <p class="wu-lead">A well-organised manufacturing facility plays an important role in maintaining
+                        product consistency and meeting production schedules.</p>
+                    <p class="wu-lead">At LBH International, our manufacturing operations are planned around the
+                        specific
+                        requirements of each product category. From receiving raw materials to preparing finished goods
+                        for dispatch, every stage has a defined purpose.</p>
+                </div>
+                <div class="wu-cards-4">
+                    <div class="wu-card">
+                        <h3>Raw Material Handling</h3>
+                        <p>Ingredients are received, identified and evaluated according to their specifications before
+                            being approved for production. Proper handling and storage help maintain the quality of the
+                            materials used in manufacturing.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Manufacturing &amp; Processing</h3>
+                        <p>Different formulations require different mixing techniques, processing temperatures and
+                            production conditions. Our team follows product-specific manufacturing procedures to
+                            maintain
+                            the desired texture, appearance and consistency.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Filling &amp; Packaging</h3>
+                        <p>Once the product meets the required specifications, it moves to the filling and packaging
+                            stage. Attention is given to fill quantity, sealing, container suitability and overall
+                            presentation.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Finished Product Inspection</h3>
+                        <p>Before dispatch, finished products are reviewed against the approved requirements. This
+                            includes checking packaging condition, labelling, batch details and other relevant product
+                            specifications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Our Commitment to Quality -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="split-2col" style="margin-bottom: 36px;">
+                    <div class="split-media wu-split-img">
+                        <img src="assets/images/services/why-us3.png" alt="LBH International Quality Control Laboratory"
+                            loading="lazy">
+                    </div>
+                    <div class="split-body">
+                        <h2>Our Commitment to Quality</h2>
+                        <p>Your customers expect the same experience every time they purchase your product. Maintaining
+                            that consistency is one of our biggest responsibilities as a manufacturing partner.</p>
+                        <p>At LBH International, quality considerations begin with ingredient selection and continue
+                            through formulation, manufacturing, packaging and final inspection.</p>
+                    </div>
+                </div>
+                <div class="wu-cards-2">
+                    <div class="wu-card">
+                        <h3>Quality Control (QC)</h3>
+                        <p>Our quality control process focuses on evaluating raw materials, products during
+                            manufacturing and finished goods against defined specifications.</p>
+                        <p>Depending on the product category, quality checks may include appearance, colour, fragrance,
+                            pH, viscosity, consistency and fill quantity. These evaluations help identify variations
+                            before products are released for dispatch.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Quality Assurance (QA)</h3>
+                        <p>Quality assurance focuses on how products are manufactured and how each stage of production
+                            is managed.</p>
+                        <p>Through documented procedures, batch records, material verification and process monitoring,
+                            we
+                            work towards maintaining consistency across production batches and reducing avoidable
+                            variations.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Ingredient &amp; Composition Analysis</h3>
+                        <p>Understanding the composition of raw materials is particularly important when working with
+                            essential oils, botanical extracts and fragrance ingredients.</p>
+                        <p>Where required, specialised analytical methods such as Gas Chromatography and Gas
+                            Chromatography–Mass Spectrometry (GC-MS) can be used to evaluate ingredient composition and
+                            verify relevant quality parameters.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Cosmetic Product Testing</h3>
+                        <p>Every cosmetic formulation has its own testing requirements. A face wash may require
+                            evaluation of its cleansing characteristics and foam, while a moisturiser may need closer
+                            attention to its texture, stability and spreadability.</p>
+                        <p>Depending on the formulation, product evaluation may include the following:</p>
+                        <ul class="check-bullet-list wu-tests-grid">
+                            <li>pH Testing</li>
+                            <li>Viscosity Testing</li>
+                            <li>Stability Testing</li>
+                            <li>Microbiological Testing</li>
+                            <li>Fragrance Evaluation</li>
+                            <li>Colour and Appearance Evaluation</li>
+                            <li>Foam Evaluation</li>
+                            <li>Specific Gravity Testing</li>
+                            <li>Packaging Compatibility Testing</li>
+                            <li>Active Ingredient Analysis</li>
+                            <li>Preservative Efficacy Testing</li>
+                            <li>Fill Weight and Volume Verification</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Product Packaging Solutions -->
+        <section class="section-pad bg-soft">
+            <div class="container">
+                <div class="split-2col" style="margin-bottom: 36px;">
+                    <div class="split-body">
+                        <h2>Product Packaging Solutions</h2>
+                        <p>Packaging is often the first thing a customer notices about your product. Once they start
+                            using it, practical details such as how easily the pump works, how securely the cap closes
+                            and how conveniently the product dispenses become equally important.</p>
+                        <p>At LBH International, we help you choose packaging that complements your brand identity and
+                            suits the formulation inside.</p>
+                    </div>
+                    <div class="split-media wu-split-img">
+                        <img src="assets/images/services/why-us4.png"
+                            alt="LBH International Cosmetic Packaging Solutions" loading="lazy">
+                    </div>
+                </div>
+                <h3 class="text-center" style="font-size: 24px; font-weight: 700; margin: 0 0 8px;">Packaging Options
+                </h3>
+                <div class="wu-cards-4">
+                    <div class="wu-card">
+                        <h3>Bottles</h3>
+                        <p>Suitable for shampoos, conditioners, body washes, hair oils, toners and other liquid
+                            formulations.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Tubes</h3>
+                        <p>A convenient packaging choice for face washes, creams, gels, sunscreens and other personal
+                            care products.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Jars</h3>
+                        <p>Ideal for body butters, face masks, moisturisers, hair masks and thicker formulations.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Dropper Bottles</h3>
+                        <p>Designed for facial serums, essential oils, hair serums and products that require controlled
+                            dispensing.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Pump &amp; Airless Bottles</h3>
+                        <p>Suitable for lotions, serums, creams and formulations that benefit from controlled dispensing
+                            and reduced exposure to air.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Spray Bottles</h3>
+                        <p>A practical option for facial mists, hair sprays, body mists and liquid personal care
+                            products.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Sachets &amp; Pouches</h3>
+                        <p>Suitable for product samples, travel-size products, powders, refills and single-use
+                            applications.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>Custom Packaging &amp; Labelling</h3>
+                        <p>We assist brands with packaging selection, container sizes, closures, label placement and
+                            secondary packaging. Whether you prefer a minimal design, a premium finish or a more
+                            practical everyday packaging format, we help you explore options that fit your product and
+                            budget.</p>
+                    </div>
+                </div>
+                <div class="wu-btn-wrap">
+                    <a href="contact-us" class="btn-submit-primary">Explore Packaging Options</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Storage & Inventory Management -->
+        <section class="section-pad">
+            <div class="container split-2col">
+                <div class="split-body">
+                    <h2>Storage &amp; Inventory Management</h2>
+                    <p>Proper storage is an essential part of maintaining product quality. Raw materials, packaging
+                        components and finished products often have different handling and storage requirements.</p>
+                    <p>At LBH International, we organise inventory around these requirements to support smoother
+                        production planning and timely order fulfilment.</p>
+                    <p><strong>Our storage and inventory management practices focus on the following:</strong></p>
+                    <ul class="check-bullet-list">
+                        <li>Organised storage of raw materials and finished products.</li>
+                        <li>Separate identification of packaging materials.</li>
+                        <li>Batch-wise inventory tracking.</li>
+                        <li>Appropriate storage conditions for different ingredients.</li>
+                        <li>Stock rotation and expiry monitoring.</li>
+                        <li>Restricted access to designated storage areas.</li>
+                        <li>Regular inventory verification.</li>
+                        <li>Order-wise packing and dispatch coordination.</li>
+                    </ul>
+                </div>
+                <div class="split-media wu-split-img">
+                    <img src="assets/images/common/manufacture-lt.jpg"
+                        alt="LBH International Storage and Manufacturing Facility" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 10: Certifications & Manufacturing Standards -->
+        <section class="section-pad certifications-section bg-soft">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Certifications &amp; Manufacturing Standards</h2>
+                </div>
+                <div class="cert-split-grid">
+                    <div class="cert-logos-grid-3x3">
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-3.jpg" alt="GMP Certified"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-2.jpg" alt="HALAL Certified"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-4.jpg" alt="KOSHER Certified"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-5.jpg" alt="HACCP Certified"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-6.jpg" alt="ISO 9001:2015"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/intertek.png" alt="Intertek"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-7.jpg" alt="FSSAI Approved"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-9.jpg" alt="SMETA"
+                                loading="lazy"> </div>
+                        <div class="cert-logo-box"> <img src="assets/images/logos/cert-81.jpg" alt="FDA Registered"
+                                loading="lazy"> </div>
+                    </div>
+                    <div class="cert-copy">
+                        <p>When you choose a manufacturing partner, having access to the right documentation helps you
+                            make informed business decisions.</p>
+                        <p>At LBH International, we understand the importance of manufacturing standards, product
+                            documentation and applicable regulatory requirements. Our team can guide you through the
+                            documentation relevant to your product category and intended market.</p>
+                        <h3 style="margin: 18px 0 10px; font-size: 18px;">Our Certifications</h3>
+                        <ul class="check-bullet-list">
+                            <li>GMP Certification</li>
+                            <li>ISO Certification</li>
+                            <li>Manufacturing Licence</li>
+                            <li>AYUSH Manufacturing Licence</li>
+                            <li>FSSAI Licence</li>
+                            <li>HALAL, KOSHER, HACCP, SMETA &amp; FDA Registered</li>
+                        </ul>
+                        <div style="margin-top: 22px;">
+                            <a href="certifications" class="btn-submit-primary">View Our Certifications</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: How We Bring Your Product to Life -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>How We Bring Your Product to Life</h2>
+                    <p class="wu-lead">We understand that developing a product can feel complicated, especially when you
+                        are launching a brand for the first time. Our team guides you through each stage so you know
+                        what to expect and when your input is needed.</p>
+                </div>
+                <div class="wu-cards-3">
+                    <div class="wu-card">
+                        <span class="wu-step-num">01</span>
+                        <h3>Share Your Product Idea</h3>
+                        <p>Tell us about the product you want to create, your target customers, preferred ingredients,
+                            expected quantity and budget.</p>
+                    </div>
+                    <div class="wu-card">
+                        <span class="wu-step-num">02</span>
+                        <h3>Discuss Your Requirements</h3>
+                        <p>Our team helps you explore suitable formulation options, packaging formats, manufacturing
+                            quantities and estimated costs.</p>
+                    </div>
+                    <div class="wu-card">
+                        <span class="wu-step-num">03</span>
+                        <h3>Develop &amp; Review Samples</h3>
+                        <p>We prepare product samples for your evaluation. You review the formulation and share your
+                            feedback so that any necessary adjustments can be made.</p>
+                    </div>
+                    <div class="wu-card">
+                        <span class="wu-step-num">04</span>
+                        <h3>Finalise Packaging</h3>
+                        <p>Choose your preferred container, size, closure, label and packaging design based on your
+                            product requirements.</p>
+                    </div>
+                    <div class="wu-card">
+                        <span class="wu-step-num">05</span>
+                        <h3>Begin Manufacturing</h3>
+                        <p>Once the formulation, packaging and commercial details are approved, we schedule your order
+                            for production.</p>
+                    </div>
+                    <div class="wu-card">
+                        <span class="wu-step-num">06</span>
+                        <h3>Quality Checks &amp; Dispatch</h3>
+                        <p>Finished products undergo the agreed quality checks before being packed and prepared for
+                            dispatch.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 12: A Manufacturing Partner for Every Stage of Your Business -->
+        <section class="section-pad bg-soft">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>A Manufacturing Partner for Every Stage of Your Business</h2>
+                    <p class="wu-lead">Whether you are an entrepreneur with a new product idea or an established
+                        business
+                        looking to expand your range, LBH International works around your manufacturing requirements.
+                    </p>
+                </div>
+                <div class="wu-cards-4">
+                    <div class="wu-card">
+                        <h3>For Startups</h3>
+                        <p>We help you understand formulation options, packaging choices, production quantities and
+                            costs
+                            so you can make informed decisions while launching your first product.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>For Established Brands</h3>
+                        <p>We support product range expansion, formulation improvements, repeat manufacturing and
+                            growing
+                            production requirements.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>For E-Commerce &amp; D2C Brands</h3>
+                        <p>We help develop products around your target audience, price positioning, packaging
+                            preferences and online retail requirements.</p>
+                    </div>
+                    <div class="wu-card">
+                        <h3>For Distributors &amp; Retailers</h3>
+                        <p>We offer private label manufacturing support for businesses looking to introduce products
+                            under their own brand name.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 13: Let's Create Your Next Product Together -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="wu-cta-box">
+                    <h2>Let's Create Your Next Product Together</h2>
+                    <p>You may already know exactly what you want to manufacture, or you may still be exploring a few
+                        ideas. Either way, we would love to hear what you have in mind.</p>
+                    <p>Share your requirements with LBH International, and our team will help you understand the
+                        available
+                        formulations, packaging options, manufacturing quantities, pricing and expected timelines.</p>
+                    <p><strong>Your next product starts with a conversation.</strong></p>
+                    <div class="wu-btn-wrap">
+                        <a class="btn-submit-primary js-open-quote-modal">Request a Quote</a>
+                        <a href="contact-us" class="wu-btn-outline">Talk to Our Manufacturing Team</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="quote-section" id="requestAQuoteSec"
+            style="background-image: url('assets/images/banners/req-qury-bg.png');">
+            <div class="quote-overlay"></div>
+            <div class="container quote-container">
+                <form class="quote-grid-form quote-inline-card js-ajax-form" action="#" method="post">
+                    <div class="text-bold">
+                        <h2>Let's Create Your Next Product Together</h2>
+                        <p>Have a product idea in mind? Perhaps you already know the ingredients you want to use, or you
+                            are still exploring which product category would be right for your brand. Either way, we
+                            would love to hear from you.</p>
+                        <p>Tell us a little about your business, the products you are interested in and what you would
+                            like to achieve. Our team will help you explore formulation options, packaging
+                            possibilities, manufacturing requirements and the next steps towards launching your product.
+                        </p>
+                        <h3>Request a Free Quote</h3>
+                    </div>
+                    <div class="form-row-2">
+                        <input type="text" name="first_name" placeholder="First Name*" required
+                            autocomplete="given-name">
+                        <input type="text" name="last_name" placeholder="Last Name*" required
+                            autocomplete="family-name">
+                    </div>
+                    <div class="form-row-2">
+                        <input type="email" name="email" placeholder="Email Address*" required autocomplete="email">
+                        <input type="tel" name="phone" placeholder="Phone Number*" required autocomplete="tel">
+                    </div>
+                    <div class="form-row-2">
+                        <input type="text" name="company" placeholder="Company Name" autocomplete="organization">
+                        <select name="country">
+                            <option value="">Country</option>
+                            <option>India</option>
+                            <option>United States</option>
+                            <option>United Kingdom</option>
+                            <option>United Arab Emirates</option>
+                            <option>Malaysia</option>
+                            <option>Turkey</option>
+                            <option>Canada</option>
+                            <option>Australia</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-row-2">
+                        <select name="product_name">
+                            <option value="">Product Category</option>
+                            <option>Skincare Products</option>
+                            <option>Hair Care Products</option>
+                            <option>Men's Grooming Products</option>
+                            <option>Bath &amp; Shower Products</option>
+                            <option>Intimate Care Products</option>
+                            <option>Personal Wellness Products</option>
+                            <option>Ayurvedic Products</option>
+                            <option>Other</option>
+                        </select>
+                        <select name="order_quantity">
+                            <option value="">Estimated Order Quantity</option>
+                            <option>2000 to 5000 pcs</option>
+                            <option>5000 to 9000 pcs</option>
+                            <option>More than 10000 pcs</option>
+                        </select>
+                    </div>
+                    <select name="brand_type">
+                        <option value="">Service Required</option>
+                        <option>Private Label Manufacturing</option>
+                        <option>Contract Manufacturing</option>
+                        <option>Custom Product Formulation</option>
+                    </select>
+                    <textarea name="enquiry" rows="4" placeholder="Tell Us About Your Requirements*"
+                        required></textarea>
+                    <div class="text-center">
+                        <button type="submit" class="btn-submit-primary">Submit Your Enquiry &rarr;</button>
+                    </div>
+                    <div class="form-feedback" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-top-bar">
+            <div class="container footer-top-inner">
+                <div class="footer-brand"> <img src="assets/images/logos/logo.png" alt="LBH International" width="72"
+                        height="72"> <span>LBH International</span> </div>
+                <form class="newsletter-form js-ajax-form" action="#" method="post"> <input type="email" name="email"
+                        placeholder="Your email address" required autocomplete="email"> <button type="submit"
+                        class="btn-green-pill">SIGN UP</button> <span class="form-feedback" aria-live="polite"></span>
+                </form>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="container footer-grid">
+                <div class="footer-col">
+                    <h4>Contact &amp; Addresses</h4>
+                    <p><strong>Corporate Address:</strong><br>870, JMG Tower, Phase V, Udyog Vihar, Sector 19, Gurugram,
+                        Haryana, India - 122016</p>
+                    <p><strong>Warehouse Address:</strong><br>Plot No 1A, Street No-2, Sec 4, Model Economic Township,
+                        Jhajjar, Haryana, India - 124103</p>
+                    <p><strong>Email:</strong> <a href="mailto:info@bointernational.net">info@bointernational.net</a>
+                    </p>
+                    <p><strong>Phone:</strong> <a href="tel:+919311646267">+91 9311646267</a></p>
+                    <p><strong>Timings:</strong> 10:00 am to 7:00 pm (Mon-Sat)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Global Presence</h4>
+                    <ul class="footer-links">
+                        <li><a href="global-presence/private-label-cosmetics-usa">USA</a></li>
+                        <li><a href="global-presence/private-label-cosmetics-uk">UK</a></li>
+                        <li><a href="global-presence/private-label-cosmetics-turkey">TURKEY</a></li>
+                        <li><a href="global-presence/private-label-cosmetics-malaysia">MALAYSIA</a></li>
+                        <li><a href="global-presence/private-label-cosmetics-uae">UAE</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="product-category/skincare">SKIN CARE</a></li>
+                        <li><a href="product-category/haircare">HAIR CARE</a></li>
+                        <li><a href="product-category/mens-grooming">MEN'S GROOMING</a></li>
+                        <li><a href="product-category/bath-and-shower">BATH &amp; SHOWER</a></li>
+                        <li><a href="product-category/perfumes">PERFUMES</a></li>
+                        <li><a href="products">EXPLORE MORE</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="private-label-third-party-cosmetic-manufacturer">PRIVATE LABEL</a></li>
+                        <li><a href="contract-manufacturing">CONTRACT MANUFACTURING</a></li>
+                        <li><a href="custom-formulation">CUSTOM FORMULATION</a></li>
+                        <li><a href="https://www.bointernational.net/wp-content/uploads/2023/07/BO-International-Brochure.pdf"
+                                target="_blank" rel="noopener">PRODUCT BROCHURE</a></li>
+                        <li><a href="https://www.bointernational.net/wp-content/uploads/2025/08/Perfume-Catalogue.pdf"
+                                target="_blank" rel="noopener">PERFUME CATALOGUE</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container footer-bottom-meta">
+                <div class="policy-links"> <a href="privacy-policy">Privacy Policy</a> <span>|</span> <a
+                        href="terms-and-condition">Terms &amp; Conditions</a> <span>|</span> <a
+                        href="disclaimer">Disclaimer</a> </div>
+                <div class="social-links"> <span>Follow Us:</span> <a
+                        href="https://www.linkedin.com/company/bo-international/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn">in</a> <a href="https://www.facebook.com/bointernationalonline"
+                        target="_blank" rel="noopener" aria-label="Facebook">f</a> <a
+                        href="https://www.instagram.com/bointernationl" target="_blank" rel="noopener"
+                        aria-label="Instagram">ig</a> <a href="https://www.youtube.com/channel/UCxbCe1g2O8BVQfcl_1Wxsog"
+                        target="_blank" rel="noopener" aria-label="YouTube">yt</a> </div>
+            </div>
+        </div>
+        <div class="copyright-bar">
+            <div class="container">
+                <p>Copyright 2026 Lebroid Health Care. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer> <!-- Floating WhatsApp Widget --> <a href="https://api.whatsapp.com/send/?phone=919311355863"
+        target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp"> <img
+            src="assets/images/icons/whatsapp-icon.png" alt="Whatsapp Icon" width="56" height="56"> </a>
+    <!-- Sticky Vertical Request Free Quote Tab --> <button type="button"
+        class="sticky-quote-tab js-open-quote-modal">Request Free Quote</button>
+    <!-- Global Slide-Out / Modal Quote Drawer -->
+    <div class="modal-overlay" id="quoteModal" aria-hidden="true" role="dialog" aria-labelledby="quoteModalTitle">
+        <div class="modal-card"> <button type="button" class="modal-close js-close-modal"
+                aria-label="Close Quote Modal">&times;</button>
+            <h3 id="quoteModalTitle">Request Free Quote</h3>
+            <p>Share your requirements and our formulation experts will get back to you within 24 hours.</p>
+            <form class="quote-grid-form js-ajax-form" action="#" method="post">
+                <div class="form-row-2"> <input type="text" name="first_name" placeholder="First Name*" required
+                        autocomplete="given-name"> <input type="text" name="last_name" placeholder="Last Name*" required
+                        autocomplete="family-name"> </div>
+                <div class="form-row-2"> <input type="email" name="email" placeholder="Email*" required
+                        autocomplete="email"> <input type="tel" name="phone" placeholder="Phone*" required
+                        autocomplete="tel"> </div>
+                <div class="form-row-2"> <input type="text" name="company" placeholder="Company"
+                        autocomplete="organization"> <select name="product_name">
+                        <option value="">Select Product</option>
+                        <option>Skin Care Range</option>
+                        <option>Hair Care Range</option>
+                        <option>Men's Grooming</option>
+                        <option>Baby Care Range</option>
+                        <option>Hygiene</option>
+                        <option>Bath &amp; Shower</option>
+                        <option>Oral Care</option>
+                        <option>Soap Making Supplies</option>
+                        <option>Cosmetic Raw Ingredients</option>
+                        <option>Other</option>
+                    </select> </div>
+                <div class="form-row-2"> <select name="country">
+                        <option value="">Select Country</option>
+                        <option>India</option>
+                        <option>United States</option>
+                        <option>United Kingdom</option>
+                        <option>United Arab Emirates</option>
+                        <option>Malaysia</option>
+                        <option>Turkey</option>
+                        <option>Canada</option>
+                        <option>Australia</option>
+                        <option>Other</option>
+                    </select> <select name="order_quantity">
+                        <option value="">Select Order Quantity</option>
+                        <option>2000 to 5000 pcs</option>
+                        <option>5000 to 9000 pcs</option>
+                        <option>More than 10000 pcs</option>
+                    </select> </div> <select name="brand_type">
+                    <option value="">Brand Type</option>
+                    <option>I have an existing brand</option>
+                    <option>I am starting a new brand</option>
+                </select> <textarea name="enquiry" rows="3" placeholder="Enquiry*" required></textarea> <button
+                    type="submit" class="btn-submit-primary">Submit Request</button>
+                <div class="form-feedback" aria-live="polite"></div>
+            </form>
+        </div>
+    </div> <!-- Lightbox Modal for Certificates & Gallery -->
+    <div class="modal-overlay" id="lightboxModal" aria-hidden="true" role="dialog">
+        <div class="lightbox-card"> <button type="button" class="modal-close js-close-modal"
+                aria-label="Close Lightbox">&times;</button> <img src="" alt="" id="lightboxImg">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
