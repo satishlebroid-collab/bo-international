@@ -785,7 +785,7 @@
 }
 
 .prd-intro-card p {
-    max-width: 780px;
+    /* max-width: 780px; */
     margin: 0 auto;
     font-size: 15px;
     color: var(--muted);
@@ -871,6 +871,18 @@
     list-style: none;
     padding: 0;
     margin: 0 0 10px;
+}
+
+.prd-subcat-box ul.prd-list-2col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 16px;
+}
+
+@media (max-width: 575px) {
+    .prd-subcat-box ul.prd-list-2col {
+        grid-template-columns: 1fr;
+    }
 }
 
 .prd-subcat-box li {
@@ -1104,6 +1116,16 @@
     background: var(--green);
     border-color: var(--green);
     color: var(--white);
+}
+
+.gallery-filter-tabs {
+    gap: 8px;
+}
+
+.gallery-filter-tabs .tab-btn {
+    padding: 7px 12px;
+    font-size: 12px;
+    white-space: nowrap;
 }
 
 .ingredients-grid {
@@ -1715,7 +1737,26 @@
     color: var(--dark);
     text-align: center;
     padding: 14px 4px 2px;
-    margin: 0;
+    margin: 0 0 12px;
+}
+
+.cat-enquiry-btn {
+    margin-top: auto;
+    align-self: center;
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 25px;
+    padding: 8px 24px;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.cat-enquiry-btn:hover {
+    background: var(--green-dark);
+    transform: translateY(-1px);
 }
 
 .cat-seo-section {
@@ -1767,6 +1808,68 @@
 .cat-read-toggle:hover {
     background: var(--green);
     color: var(--white);
+}
+
+.cat-section-block {
+    margin-top: 28px;
+}
+
+.cat-sub-heading {
+    font-size: 19px;
+    line-height: 26px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--green);
+    display: inline-block;
+}
+
+.cat-items-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cat-item-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white);
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.cat-item-pill::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    flex-shrink: 0;
+}
+
+.cat-item-pill:hover {
+    border-color: var(--green);
+    background: #f4f9f4;
+}
+
+.cat-item-pill.is-raw {
+    background: #f8faf8;
+    border-color: #d7e3d7;
+    font-weight: 500;
+}
+
+.cat-seo-highlight {
+    font-weight: 700;
+    color: var(--dark);
+    font-size: 16px;
+    margin-top: 14px;
 }
 
 /* Blog Category Pages (matches bointernational.net/blogs/category/*) */
@@ -1975,4 +2078,279 @@
     line-height: 25px;
     color: var(--text);
     margin: 0 0 12px;
+}
+
+/* About Page Extended Sections */
+.about-hero-sec .hero-content>p {
+    max-width: 780px;
+    margin-bottom: 12px;
+}
+
+.about-stats-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.about-expertise-box {
+    background: var(--white);
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 22px 24px;
+}
+
+.about-expertise-box h3 {
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.about-values-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.about-values-detail-grid .value-card {
+    text-align: left;
+    padding: 24px;
+}
+
+.about-values-detail-grid .value-card img {
+    margin: 0 0 12px;
+}
+
+.about-values-detail-grid .value-card p {
+    font-size: 14.5px;
+    line-height: 22px;
+    color: var(--muted);
+    margin: 8px 0 0;
+}
+
+.about-vm-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+}
+
+.about-vm-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 12px;
+    padding: 26px 28px;
+}
+
+.about-vm-card h3 {
+    font-size: 24px;
+    color: var(--green);
+    margin: 0 0 12px;
+}
+
+.about-vm-card p {
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 15px;
+    line-height: 24px;
+    margin: 0 0 10px;
+}
+
+.about-products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.about-prod-list-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.about-prod-cat-card {
+    background: var(--white);
+    border: 1px solid #e2e8e2;
+    border-radius: 10px;
+    padding: 20px 22px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.about-prod-cat-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--green);
+}
+
+.about-prod-cat-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.about-prod-cat-card h3 a:hover {
+    color: var(--green);
+}
+
+.about-prod-cat-card ol {
+    margin: 0;
+    padding-left: 18px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 16px;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--text);
+}
+
+@media (max-width: 767px) {
+    .about-prod-list-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-prod-cat-card ol {
+        grid-template-columns: 1fr;
+    }
+}
+
+.about-convo-box {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8e2;
+    text-align: center;
+}
+
+.about-convo-box h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 8px;
+}
+
+.about-convo-box p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 12px;
+}
+
+.about-cat-pill {
+    display: block;
+    background: var(--white);
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 13px 16px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--dark);
+    text-align: center;
+    transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.about-cat-pill:hover {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+}
+
+.about-markets-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.about-qa-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.about-ceo-grid {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 44px;
+    align-items: start;
+    /* max-width: 980px; */
+}
+
+.about-ceo-media {
+    width: 260px;
+    margin: 0 auto;
+}
+
+.about-ceo-photo-wrap {
+    position: relative;
+}
+
+.about-ceo-photo-wrap img {
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.about-ceo-bar {
+    display: block;
+    width: 76px;
+    height: 8px;
+    background: var(--green);
+}
+
+.about-ceo-bar-bottom {
+    margin-left: auto;
+    margin-top: 12px;
+}
+
+.about-ceo-name {
+    margin: 14px 0 0;
+    font-size: 14.5px;
+    line-height: 21px;
+    color: var(--dark);
+}
+
+.about-ceo-name span {
+    font-weight: 600;
+}
+
+.about-ceo-eyebrow {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.about-ceo-body h2 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 16px;
+}
+
+.about-ceo-body p {
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--text);
+    margin: 0 0 12px;
+}
+
+.career-dept-card {
+    display: flex;
+    flex-direction: column;
+}
+.career-dept-card ul {
+    padding-left: 18px;
+    margin: 8px 0 16px;
+    flex: 1;
+}
+.career-dept-card li {
+    margin-bottom: 6px;
+    font-size: 14.5px;
+    color: var(--text);
+}
+.career-view-jobs {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--green-dark);
+    margin-top: auto;
+}
+.career-view-jobs:hover {
+    text-decoration: underline;
 }

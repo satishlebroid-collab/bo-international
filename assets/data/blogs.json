@@ -1,326 +1,50 @@
 {
   "business": [
     {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
+      "title": "Drug or Cosmetic? FDA Claims That Can Get Your Skincare Brand in Trouble",
       "url": "blogs/drug-and-cosmetic-fda-claims",
       "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "To successfully launch a skincare, haircare, or personal care product, you need more than a good formulation. Brands also need to understand FDA cosmetic vs drug claims..."
-    },
-    {
-      "title": "How To Spot Fake Or Diluted Essential Oils Before You Buy",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Buying pure products guarantees you a cost-effective, risk-free and compliance-free experience. Product purity is the degree of active or botanical integrity..."
-    },
-    {
-      "title": "FOB, CIF or DDP? Shipping Terms for US Buyers Explained Simply",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "The FDA Modernization of Cosmetics Regulation Act (MoCRA) places strict regulations on the import of private label personal care and cosmetic shipments..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Many beauty brands fear sharing their formula with the cosmetic manufacturer. This is because they feel that they will lose control over their IP without proper NDAs..."
-    },
-    {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Concentrated, sustainable, and travel-ready waterless formulations are reshaping modern private label skincare and haircare product lines globally..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Real-time and accelerated stability testing protocols ensure shelf life, pH consistency, emulsion integrity, and regulatory compliance for export markets..."
-    },
-    {
-      "title": "Private Label vs Contract Manufacturing: Which Model Fits Your Brand?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Comparing turnkey private label SKUs with bespoke contract manufacturing to help emerging D2C and enterprise beauty founders choose the right scaling path..."
-    },
-    {
-      "title": "Export Documentation Checklist for Cosmetic Importers (COA, MSDS, CFS)",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "A step-by-step guide to Certificate of Analysis (COA), Material Safety Data Sheet (MSDS), and Certificate of Free Sale requirements for international trade..."
-    },
-    {
-      "title": "Understanding MoCRA Compliance for Private Label Beauty Brands in 2026",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "Key facility registration, product listing, adverse event reporting, and safety substantiation obligations every US cosmetic brand must follow..."
-    },
-    {
-      "title": "How GC/MS Testing Ensures Essential Oil Purity for B2B Formulators",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Why Gas Chromatography–Mass Spectrometry reports are essential when sourcing bulk botanical and essential oils from global suppliers..."
-    },
-    {
-      "title": "Scaling Production from 2,000 to 50,000 Units Without Losing Quality",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "How automated filling lines, batch traceability, and ISO 22716 GMP workflows keep your formulations consistent as order volumes grow..."
-    },
-    {
-      "title": "Packaging Sourcing & Compatibility Testing for Clean Beauty Startups",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Avoiding formula-container reactions by running compatibility checks across airless pumps, glass droppers, and recyclable HDPE tubes..."
+      "excerpt": "When it comes to skincare, haircare, and personal care products, the words used to describe their benefits matter more than you might think. Understand the difference between cosmetics and drugs under FDA guidelines."
     }
   ],
   "cosmetics": [
     {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
+      "title": "Why Start a Cosmetics Business? 7 Reasons the Beauty Industry Is a Big Opportunity for Startups",
+      "url": "blogs/why-start-a-cosmetics-business",
       "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Discover how waterless powders, balms, and concentrated serums reduce preservative load, lower shipping weight, and boost active potency..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Learn how accelerated thermal cycling, centrifuge separation, and microbial challenge tests validate cosmetic product safety before launch..."
-    },
-    {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "Avoid FDA warning letters by framing product benefits around appearance and cleansing rather than medical treatment or disease prevention..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Practical legal and operational safeguards to keep your proprietary cosmetic formulations secure during R&D and commercial production..."
-    },
-    {
-      "title": "Clean Beauty Ingredient Standards: What Global Retailers Expect",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Formulating paraben-free, sulfate-free, and silicone-free colour and skin cosmetics that meet European and North American retail guidelines..."
-    },
-    {
-      "title": "Global Cosmetic Import Rules: Navigating FOB, CIF, and DDP Shipments",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "Everything cosmetic brand owners need to know about freight insurance, customs clearance, and landed cost calculations..."
-    },
-    {
-      "title": "Custom Pigment Blending & Shade Matching for Colour Cosmetics",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "How R&D laboratories achieve batch-to-batch colour consistency across lipsticks, foundations, and mineral palettes..."
-    },
-    {
-      "title": "Microbial & Preservative Efficacy Testing (PET) in Skincare & Makeup",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Why ISO 11930 preservative efficacy testing is mandatory for water-containing emulsions and how to pass it cleanly..."
+      "excerpt": "Explore seven reasons why starting a cosmetics business is an attractive opportunity for startups - from the growing online beauty market and private-label manufacturing to natural and sustainable beauty."
     }
   ],
   "skincare-tips": [
     {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "How skincare brands can market anti-ageing, brightening, and barrier-repair serums effectively while staying 100% compliant with cosmetic regulations..."
-    },
-    {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Why anhydrous facial oils, cleansing balms, and concentrated vitamin C powders deliver higher stability and potency for daily skincare..."
-    },
-    {
-      "title": "How To Spot Fake Or Diluted Essential Oils Before You Buy",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Essential oils used in facial serums and aromatherapy must be 100% pure and steam-distilled or cold-pressed to prevent skin sensitization..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Ensuring active ingredients like Bakuchiol, Niacinamide, and Hyaluronic Acid retain their potency throughout the product shelf life..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
+      "title": "7 Best Morning Skincare Routine Steps for Healthy, Glowing Skin",
+      "url": "blogs/7-best-morning-skincare-routine-steps",
       "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "How to brief your R&D formulation chemist on texture, viscosity, pH, and hero botanicals while protecting your brand's intellectual property..."
-    },
-    {
-      "title": "FOB, CIF or DDP? Shipping Terms for US Buyers Explained Simply",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "Managing temperature-sensitive skincare shipments from India to international fulfillment centers with reliable Incoterms..."
-    },
-    {
-      "title": "Bakuchiol vs Retinol: Formulating Gentle Anti-Ageing Skincare Lines",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Why plant-derived Bakuchiol is the fastest-growing active for sensitive skin serums, night creams, and under-eye treatments..."
-    },
-    {
-      "title": "pH Balance in Cleansers, Toners, and Leave-On Actives",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Maintaining optimal skin-friendly pH levels (4.5 to 5.5) for AHAs, BHAs, and barrier-strengthening moisturizers..."
+      "excerpt": "A morning skincare routine prepares your skin for the day ahead. Learn the seven essential steps - from gentle cleansing to sunscreen - and how to choose products for your skin type."
     }
   ],
   "trends-insights": [
     {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Exploring the global shift toward waterless personal care, solid shampoo bars, and eco-conscious concentrated skincare..."
-    },
-    {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "Emerging regulatory scrutiny on beauty marketing claims across the US, UK, UAE, and Indian D2C markets..."
-    },
-    {
-      "title": "FOB, CIF or DDP? Shipping Terms for US Buyers Explained Simply",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "How global supply chain shifts are influencing private label cosmetic importing and freight term selection..."
-    },
-    {
-      "title": "How To Spot Fake Or Diluted Essential Oils Before You Buy",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
+      "title": "Korean Cosmetics Trends: 5 K-Beauty Trends Every Entrepreneur Should Know",
+      "url": "blogs/korean-cosmetics-trends-5-k-beauty-trends",
       "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Rising demand for pure aromatherapy and natural actives means stricter raw material traceability is now a competitive advantage..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Why modern consumers and retailers demand proven shelf-life data and clinical efficacy backing..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Best practices for brand founders navigating custom R&D partnerships in the booming private label beauty industry..."
-    },
-    {
-      "title": "Ayurvedic & Botanical Fusion: India's Export Boom in Personal Care",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Combining traditional herbal extracts with modern clinical actives like peptides and ceramides for global markets..."
-    },
-    {
-      "title": "Men's Grooming & Pet Care: High-Growth Niches for 2026 Brands",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Why beard care, intimate hygiene, and gentle pet grooming SKUs are delivering strong repeat purchase rates..."
+      "excerpt": "From minimalist skincare and clean beauty to sustainable packaging, personalized formulations, and fermented ingredients - discover five K-beauty trends shaping modern cosmetic brands."
     }
   ],
   "compare-choose": [
     {
-      "title": "FOB, CIF or DDP? Shipping Terms for US Buyers Explained Simply",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
+      "title": "Stock vs Custom Cosmetic Formulations: Which Is Right for Your Brand?",
+      "url": "blogs/stock-vs-custom-cosmetic-formulations",
       "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "Side-by-side comparison of FOB, CIF, and DDP shipping terms to help cosmetic importers choose the safest and most cost-effective option..."
-    },
-    {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "Comparing cosmetic-grade claims versus OTC drug claims so your brand avoids costly relabeling or customs holds..."
-    },
-    {
-      "title": "How To Spot Fake Or Diluted Essential Oils Before You Buy",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "How to compare essential oil suppliers using GC/MS purity reports, refractive index tests, and batch COAs..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Stock formulations vs exclusive custom formulas: comparing cost, speed-to-market, and intellectual property ownership..."
-    },
-    {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Comparing water-based emulsions with anhydrous balms and powders across shelf life, packaging, and sustainability..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "Real-time vs accelerated stability testing: understanding which protocol fits your launch timeline and export region..."
-    },
-    {
-      "title": "Glass Dropper vs Airless Pump: Choosing Packaging for Serums",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "How oxygen sensitivity, viscosity, and brand positioning determine the best primary packaging for your skincare line..."
-    },
-    {
-      "title": "Choosing Between ISO 22716 and WHO-GMP Certified Manufacturers",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "What international certifications mean for product quality, audit readiness, and global marketplace approvals..."
+      "excerpt": "Should you choose a ready-made stock cosmetic formulation or invest in a custom formula? Compare development time, cost, customization, testing, and MOQs to decide."
     }
   ],
   "certificate": [
     {
-      "title": "Drug or Cosmetic? Claims That Can Get Your Product in Trouble",
-      "url": "blogs/drug-and-cosmetic-fda-claims",
-      "image": "assets/images/blogs/Drug-or-Cosmetic.jpg",
-      "excerpt": "Understanding US FDA MoCRA registration, product listing, and compliant cosmetic labeling before importing or selling..."
-    },
-    {
-      "title": "Stability Testing in Cosmetics: A Complete Guide for Cosmetic Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
+      "title": "Cosmetic Batch Traceability: Why It Matters for Manufacturers and Beauty Brands",
+      "url": "blogs/cosmetic-batch-traceability",
       "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "How stability reports, Certificate of Analysis (COA), and MSDS documentation support export compliance across 50+ countries..."
-    },
-    {
-      "title": "How To Spot Fake Or Diluted Essential Oils Before You Buy",
-      "url": "blogs/how-to-spot-fake-or-diluted-essential-oils-before-you-buy",
-      "image": "assets/images/blogs/Fake-or-Diluted-Essential-Oils.jpg",
-      "excerpt": "Verifying supplier certifications, GC/MS test certificates, HALAL, KOSHER, and organic authenticity for raw ingredients..."
-    },
-    {
-      "title": "FOB, CIF or DDP? Shipping Terms for US Buyers Explained Simply",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "Mandatory customs and regulatory certificates required when clearing cosmetic shipments under FOB, CIF, or DDP terms..."
-    },
-    {
-      "title": "How To Protect Your Cosmetic Formula When Working With A Manufacturer?",
-      "url": "blogs/how-to-protect-cosmetic-formula",
-      "image": "assets/images/blogs/Protect-Cosmetic-Formula.jpg",
-      "excerpt": "Why partnering with an ISO 22716:2007, WHO-GMP, and HACCP-certified manufacturer protects both quality and IP..."
-    },
-    {
-      "title": "Waterless Beauty Formulation: A Guide for Cosmetic Brands",
-      "url": "blogs/waterless-beauty-formulation-a-guide-for-cosmetic-brands",
-      "image": "assets/images/blogs/Waterless-Beauty.jpg",
-      "excerpt": "Safety assessments, EU CPNP notifications, and dermatological testing standards for modern clean beauty formulations..."
-    },
-    {
-      "title": "What is a Certificate of Free Sale (CFS) and Why Exporters Need It",
-      "url": "blogs/fob-cif-ddp-shipping-terms",
-      "image": "assets/images/blogs/FOB-CIF-or-DDP.jpg",
-      "excerpt": "How CFS, GMP, and Allergen declarations streamline product registration in Middle East, ASEAN, and European markets..."
-    },
-    {
-      "title": "ISO 22716:2007 Cosmetic GMP Explained for Private Label Brands",
-      "url": "blogs/stability-testing-in-cosmetics",
-      "image": "assets/images/blogs/Stability-Testing.png",
-      "excerpt": "A complete overview of hygiene, raw material traceability, and batch release protocols in certified cosmetic facilities..."
+      "excerpt": "Learn how cosmetic batch traceability tracks raw materials, BMRs, quality control, packaging, and distribution - supporting targeted recalls, GMP compliance, and brand trust."
     }
   ]
 }

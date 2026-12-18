@@ -174,13 +174,19 @@
     var lightboxImg = document.getElementById('lightboxImg');
     var lightboxCaption = document.getElementById('lightboxCaption');
 
-    document.querySelectorAll('.js-open-quote-modal').forEach(function (trigger) {
-        trigger.addEventListener('click', function () {
-            if (quoteModal) {
-                quoteModal.classList.add('is-open');
-                quoteModal.setAttribute('aria-hidden', 'false');
+    document.addEventListener('click', function (e) {
+        var trigger = e.target.closest('.js-open-quote-modal');
+        if (!trigger) return;
+        e.preventDefault();
+        if (quoteModal) {
+            var prodName = trigger.getAttribute('data-product') || '';
+            var enqField = quoteModal.querySelector('textarea[name="enquiry"]');
+            if (enqField) {
+                enqField.value = prodName ? ('Enquiry for: ' + prodName) : '';
             }
-        });
+            quoteModal.classList.add('is-open');
+            quoteModal.setAttribute('aria-hidden', 'false');
+        }
     });
 
     document.querySelectorAll('.js-lightbox').forEach(function (tile) {
@@ -280,162 +286,69 @@
         var baseUrl = BASE_URL;
         var categorySubItems = {
             'skincare': [
-                ['Anti Ageing', 'anti-ageing'],
-                ['Body Butter', 'body-butter'],
-                ['Body Mist', 'body-mist'],
-                ['Derma Products', 'derma-products'],
-                ['Face Oil', 'face-oil'],
-                ['Hand Cream & Lotion', 'hand-cream-lotion'],
-                ['Tan Removal Products', 'tan-removal-products'],
-                ['Body Lotions', 'body-lotions'],
-                ['Body Oils', 'body-oils'],
-                ['Face Creams', 'face-creams'],
-                ['Face Packs & Masks', 'face-masks-packs'],
-                ['Face Wash and Cleanser', 'face-wash-and-cleanser'],
-                ['Moisturizers', 'moisturizers'],
-                ['Night Face Creams', 'night-face-creams'],
-                ['Peel Off Masks', 'peel-off-masks'],
-                ['Face Scrubs', 'face-scrubs'],
-                ['Skin Serums', 'skin-serums'],
-                ['Skin Toners', 'skin-toners'],
-                ['Sleeping Sheet Masks', 'sleeping-sheet-masks'],
-                ['Sunscreen', 'sunscreen']
-            ],
-            'baby-care': [
-                ['Nipple Butter', 'nipple-butter'],
-                ['Baby Face Wash', 'baby-face-wash'],
-                ['Baby Shampoo', 'baby-shampoo'],
-                ['Baby Body Oil', 'baby-body-oil'],
-                ['Baby Hair Oil', 'baby-hair-oil'],
-                ['Baby Lotions', 'baby-lotions'],
-                ['Nappy Rash Cream', 'nappy-rash-cream']
+                ['Face Serums', 'face-serums'],
+                ['Face Wash', 'face-wash'],
+                ['Moisturisers', 'moisturisers'],
+                ['Soaps', 'soaps'],
+                ['Gels', 'gels']
             ],
             'haircare': [
-                ['Hair Mask', 'hair-mask'],
-                ['Hair Conditioners', 'hair-conditioners'],
-                ['Hair Oils', 'hair-oils'],
-                ['Hair Serum', 'hair-serum'],
-                ['Hair Shampoos', 'hair-shampoos'],
-                ['Hair Styling Creams', 'hair-styling-creams'],
-                ['Hair Spray', 'hair-spray']
+                ['Herbal Shampoo Powder', 'herbal-shampoo-powder'],
+                ['Aloe Vera Gel', 'aloe-vera-gel'],
+                ['Lavender Powder', 'lavender-powder']
             ],
             'mens-grooming': [
-                ['Beard Wash', 'beard-wash'],
-                ['Beard Grooming', 'beard-grooming'],
-                ['Hair Styling Wax', 'hair-styling-wax'],
-                ['Mens Gels', 'mens-gels'],
-                ['Mens Creams', 'mens-creams'],
-                ['Hair Styling Gel', 'hair-styling-gel']
+                ['1% Salicylic Acid Serum', '1-salicylic-acid-serum'],
+                ['10% Vitamin C, 5% Niacinamide Face Serum', '10-vitamin-c-5-niacinamide-face-serum'],
+                ['2% Kojic Acid Serum', '2-kojic-acid-serum'],
+                ['2% Kojic Acid Serum Soap', '2-kojic-acid-serum-soap'],
+                ['2% Salicylic Acid Acne Clear Face Wash', '2-salicylic-acid-acne-clear-face-wash'],
+                ['2% Vitamin B3 Brightening Face Wash Gel', '2-vitamin-b3-brightening-face-wash-gel'],
+                ['5% Vitamin B3 Serum', '5-vitamin-b3-serum'],
+                ['Aloe Vera Gel', 'aloe-vera-gel'],
+                ['Aloe Vera Gel Lavender', 'aloe-vera-gel-lavender'],
+                ['Foaming Face Wash Cleanser', 'foaming-face-wash-cleanser'],
+                ['Hyaluronic Acid Niacinamide Moisturiser Cream', 'hyaluronic-acid-niacinamide-moisturiser-cream'],
+                ['Instant Face Cleansing Mist', 'instant-face-cleansing-mist'],
+                ['Rice Water Radiance Face Wash', 'rice-water-radiance-face-wash'],
+                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
+                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap']
             ],
             'bath-and-shower': [
-                ['Bath Salts', 'bath-salts'],
-                ['Body Scrub', 'body-scrub'],
-                ['Body Wash', 'body-wash'],
-                ['Soaps', 'soaps'],
-                ['Shower Gels', 'shower-gels'],
-                ['Bath Oils', 'bath-oils']
+                ['Epsom Salt', 'epsom-salt'],
+                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
+                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap']
             ],
             'intimate-care': [
-                ['Sexual Wellness Products', 'sexual-wellness-products'],
-                ['Intimate Foaming Wash', 'intimate-foaming-wash'],
-                ['Intimate Wash', 'intimate-wash'],
-                ['Intimate Oil', 'intimate-oil'],
-                ['Intimate Toner', 'intimate-toner'],
-                ['Anti Chafing Cream', 'anti-chafing-cream']
-            ],
-            'oral-care': [
-                ['Mouthwash', 'mouthwash'],
-                ['Toothpaste', 'toothpaste']
-            ],
-            'mother-care': [
-                ['Breast Firming Creams', 'breast-firming-creams'],
-                ['Stretch Mark Cream', 'stretch-mark-cream'],
-                ['Stretch Mark Oil', 'stretch-mark-oil']
+                ['No Discharge', 'no-discharge']
             ],
             'ayurvedic-products': [
-                ['Ayurvedic Hair Oils', 'ayurvedic-hair-oils'],
-                ['Ayurvedic Pain Relief Oils', 'ayurvedic-pain-relief-oils']
-            ],
-            'hygiene': [
-                ['Hand Sanitizers', 'hand-sanitizers'],
-                ['Hand Wash', 'hand-wash']
-            ],
-            'private-label-pet-care': [
-                ['Pet Dental Care', 'pet-dental-care'],
-                ['Pet Grooming Products', 'pet-grooming-products'],
-                ['Pet Paw Care', 'pet-paw-care'],
-                ['Pet Shampoo and Wash', 'pet-shampoo-and-wash']
-            ],
-            'pet-care': [
-                ['Pet Dental Care', 'pet-dental-care'],
-                ['Pet Grooming Products', 'pet-grooming-products'],
-                ['Pet Paw Care', 'pet-paw-care'],
-                ['Pet Shampoo and Wash', 'pet-shampoo-and-wash']
-            ],
-            'aromatherapy': [
-                ['Essential Oil Sets', 'essential-oil-sets'],
-                ['Essential Oil Blends', 'essential-oil-blends']
-            ],
-            'lipcare': [
-                ['Lip Liner', 'lip-liner'],
-                ['Lip Oil', 'lip-oil'],
-                ['Lip Stain', 'lip-stain'],
-                ['Lip Tint', 'lip-tint'],
-                ['Lip Balm', 'lip-balm'],
-                ['Lip Scrub', 'lip-scrub'],
-                ['Lip Butter', 'lip-butter'],
-                ['Lip Gloss', 'lip-gloss'],
-                ['Lip Mask', 'lip-mask'],
-                ['Lip Plumper', 'lip-plumper']
-            ],
-            'makeup-and-beauty-care': [
-                ['Bronzer', 'bronzer'],
-                ['Color Cosmetic', 'color-cosmetic'],
-                ['Eye Cosmetic', 'eye-cosmetic'],
-                ['Face Makeup', 'face-makeup'],
-                ['Foundation', 'foundation'],
-                ['Korean Cosmetics', 'korean-cosmetics'],
-                ['Makeup Primer', 'makeup-primer'],
-                ['Makeup Removers', 'makeup-removers'],
-                ['Palettes', 'palettes']
-            ],
-            'nail-care': [
-                ['Cuticle Oils', 'cuticle-oils'],
-                ['Nail Balm', 'nail-balm']
-            ],
-            'foot-care': [
-                ['Foot Balm', 'foot-balm'],
-                ['Foot Cream', 'foot-cream'],
-                ['Foot Scrub', 'foot-scrub']
-            ],
-            'home-care-products': [
-                ['Polish', 'polish']
-            ],
-            'natural-oils': [
-                ['Essential Oils', 'essential-oils'],
-                ['Carrier Oils', 'carrier-oils'],
-                ['Fragrance Oils', 'fragrance-oils']
-            ],
-            'aerosol-products': [
-                ['Cologne', 'cologne'],
-                ['Air Freshener', 'air-freshener'],
-                ['Deodorant', 'deodorant']
-            ],
-            'perfumes': [
-                ['Baby Mist Cologne', 'baby-mist-cologne'],
-                ["Kids' Perfume", 'kids-perfume'],
-                ['No Gas Deodorant', 'no-gas-deodorant'],
-                ['Unisex Perfume', 'unisex-perfume'],
-                ["Women's Perfume", 'womens-perfume'],
-                ["Men's Perfume", 'mens-perfume'],
-                ['Elixir De Parfum', 'elixir-de-parfum'],
-                ['Car Perfume', 'car-perfume'],
-                ['Pocket Perfume', 'pocket-perfume'],
-                ['Extrait De Parfum', 'extrait-de-parfum'],
-                ['Brand-Inspired Perfume', 'brand-inspired-perfume'],
-                ['Solid Perfume', 'solid-perfume'],
-                ['Eau De Parfum (EDP)', 'eau-de-parfum-edp'],
-                ['Roll-On Perfume', 'roll-on-perfume']
+                ['Akarkara', 'akarkara'],
+                ['Akarkara Capsule', 'akarkara-capsule'],
+                ['Aloe Vera Gel', 'aloe-vera-gel'],
+                ['Ashwagandha Capsule', 'ashwagandha-capsule'],
+                ['Ashwagandha Powder', 'ashwagandha-powder'],
+                ['Dhatu Fire + Dhatu Sathi', 'dhatu-fire-dhatu-sathi'],
+                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
+                ['Gokshura Capsule', 'gokshura-capsule'],
+                ['Gudamrit', 'gudamrit'],
+                ['Gut Fire', 'gut-fire'],
+                ['Herbal Shampoo Powder', 'herbal-shampoo-powder'],
+                ['Kidney Stone', 'kidney-stone'],
+                ['Konch Beej Capsule', 'konch-beej-capsule'],
+                ['Trifala Powder', 'trifala-powder'],
+                ['Moringa Capsule', 'moringa-capsule'],
+                ['Moringa Powder Jar', 'moringa-powder-jar'],
+                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap'],
+                ['Neem Karela Jamun Juice', 'neem-karela-jamun-juice'],
+                ['Neem Karela Jamun Powder', 'neem-karela-jamun-powder'],
+                ['No Discharge', 'no-discharge'],
+                ['Pain Relief Balm', 'pain-relief-balm'],
+                ['Safed Musli Capsule', 'safed-musli-capsule'],
+                ['Safed Musli Powder', 'safed-musli-powder'],
+                ['Shatavari Capsule', 'shatavari-capsule'],
+                ['Shilajit Capsule', 'shilajit-capsule'],
+                ['Shilajit Resin', 'shilajit-resin']
             ]
         };
 
@@ -518,9 +431,10 @@
             var cardsGrid = document.querySelector('.cat-cards-grid');
             if (cardsGrid) {
                 var existingImgs = Array.prototype.map.call(cardsGrid.querySelectorAll('.cat-product-thumb img'), function (img) {
-                    return img.getAttribute('src');
+                    var src = img.getAttribute('src') || '';
+                    return src.replace('Skin-Care-Range.jpg', 'Skin-Care-Range.png');
                 });
-                var fallbackImg = existingImgs[0] || (baseUrl + 'assets/images/categories/Skin-Care-Range.jpg');
+                var fallbackImg = existingImgs[0] || (baseUrl + 'assets/images/categories/Skin-Care-Range.png');
                 var variantPrefixes = [
                     'Private Label Herbal ',
                     'Private Label Organic ',
@@ -529,46 +443,18 @@
                     'Private Label Botanical ',
                     'Private Label Custom '
                 ];
-                var subProductUrl = (activeCatSlug === 'skincare' && activeSubSlug === 'skin-serums')
-                    ? (baseUrl + 'product/private-label-advance-skin-serum-manufacturer')
-                    : (activeCatSlug === 'mother-care' && activeSubSlug === 'stretch-mark-cream')
-                        ? (baseUrl + 'product/private-label-anti-stretch-marks-cream-manufacturer')
-                        : null;
 
                 cardsGrid.innerHTML = variantPrefixes.map(function (prefix, idx) {
                     var imgSrc = existingImgs[idx % Math.max(existingImgs.length, 1)] || fallbackImg;
                     var title = prefix + activeSubLabel;
-                    var productSlug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-                    var cardHref = subProductUrl || (baseUrl + 'product/' + productSlug);
-                    return '<a href="' + cardHref + '" class="cat-product-card">'
-                        + '<div class="cat-product-thumb"><img src="' + imgSrc + '" alt="' + title + '" loading="lazy"></div>'
+                    var safeTitle = title.replace(/"/g, '&quot;');
+                    return '<div class="cat-product-card">'
+                        + '<div class="cat-product-thumb"><img src="' + imgSrc + '" alt="' + safeTitle + '" loading="lazy"></div>'
                         + '<h3>' + title + '</h3>'
-                        + '</a>';
+                        + '<button type="button" class="cat-enquiry-btn js-open-quote-modal" data-product="' + safeTitle + '">Enquiry</button>'
+                        + '</div>';
                 }).join('');
             }
-        }
-
-        // Save clicked product card info so the product details page displays exact title, image & breadcrumb
-        var catCardsGrid = document.querySelector('.cat-cards-grid');
-        if (catCardsGrid) {
-            catCardsGrid.addEventListener('click', function (e) {
-                var card = e.target.closest('.cat-product-card');
-                if (!card) return;
-                var h3 = card.querySelector('h3');
-                var img = card.querySelector('img');
-                var activeCatLink = catSidebarList.querySelector('.cat-sidebar-link.is-active span');
-                try {
-                    sessionStorage.setItem('bo_selected_product', JSON.stringify({
-                        href: card.getAttribute('href'),
-                        title: h3 ? h3.textContent.trim() : '',
-                        img: img ? img.getAttribute('src') : '',
-                        catLabel: activeCatLink ? activeCatLink.textContent.trim() : '',
-                        catUrl: activeCatSlug ? (baseUrl + 'product-category/' + activeCatSlug) : (baseUrl + 'products'),
-                        subLabel: activeSubLabel || '',
-                        subUrl: activeSubLabel ? (baseUrl + 'product-category/' + activeCatSlug + '/' + activeSubSlug) : ''
-                    }));
-                } catch (err) { }
-            });
         }
     }
 
