@@ -569,10 +569,16 @@
         var blogCatSlug = blogFeedCol.getAttribute('data-blog-category');
         var blogGrid = blogFeedCol.querySelector('.blog-cards-grid');
         var paginationBar = blogFeedCol.querySelector('.pagination-bar');
-        var PER_PAGE = 4;
+        var PER_PAGE = 10;
 
-        function renderPagination(currentPage, totalPages) {
+        function renderPagination(currentPage, totalPages, totalPosts) {
             if (!paginationBar) return;
+            if (!totalPosts || totalPosts < 10 || totalPages <= 1) {
+                paginationBar.innerHTML = '';
+                paginationBar.style.display = 'none';
+                return;
+            }
+            paginationBar.style.display = '';
             var html = '';
             for (var p = 1; p <= totalPages; p++) {
                 html += '<button type="button" class="page-num' + (p === currentPage ? ' is-active' : '') + '" data-page="' + p + '">' + p + '</button>';
@@ -615,7 +621,7 @@
                     var pagePosts = allPosts.slice(start, start + PER_PAGE);
 
                     renderBlogPosts(pagePosts);
-                    renderPagination(safePage, totalPages);
+                    renderPagination(safePage, totalPages, allPosts.length);
 
                     if (shouldScroll) {
                         try {
