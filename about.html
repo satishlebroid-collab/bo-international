@@ -5,7 +5,9 @@
     <script>(function () { var f = ["product-category", "product", "blogs", "global-presence"]; var p = location.pathname; var s = p.split("/").filter(Boolean); var i = s.findIndex(function (x) { return f.indexOf(x) !== -1; }); var b = i !== -1 ? (i > 0 ? "/" + s.slice(0, i).join("/") + "/" : "/") : (p.endsWith("/") ? p : p.replace(/[^\/]*$/, "")); var el = document.createElement("base"); el.href = b; document.head.appendChild(el); window.BO_BASE_URL = b; })();</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Bo International</title>
+    <title>About LBH International | Private Label &amp; Contract Cosmetic Manufacturer</title>
+    <meta name="description"
+        content="Established on 25 December 2020, LBH International specialises in private label, third-party, contract manufacturing and custom formulation across skincare, hair care, herbal, Ayurvedic, and personal care products.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
@@ -15,14 +17,30 @@
     <link rel="stylesheet" href="assets/css/sections.css">
     <link rel="stylesheet" href="assets/css/pages.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .about-ceo-message-card { background: #f6f9f2; border-left: 4px solid var(--green-dark); border-radius: 0 14px 14px 0; padding: 26px 28px; margin-top: 26px; }
+        .about-ceo-message-card h3 { font-size: 20px; font-weight: 700; color: var(--dark); margin: 0 0 14px; }
+        .about-ceo-message-card blockquote { margin: 0; padding: 0; font-size: 14.5px; line-height: 24px; color: var(--text); }
+        .about-ceo-message-card blockquote p { margin: 0 0 12px; }
+        .about-ceo-sig { margin-top: 14px; font-size: 14px; color: var(--dark); }
+        .about-expertise-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; margin-top: 14px; }
+        .about-cta-banner { background: linear-gradient(135deg, #1b2419 0%, #2d3e28 100%); color: #fff; border-radius: 18px; padding: 48px 36px; text-align: center; }
+        .about-cta-banner h2 { color: #fff; margin: 0 0 14px; }
+        .about-cta-banner p { color: rgba(255,255,255,0.88); max-width: 740px; margin: 0 auto 14px; font-size: 15.5px; line-height: 25px; }
+        @media (max-width: 767px) {
+            .about-expertise-grid { grid-template-columns: 1fr; }
+            .about-ceo-message-card { padding: 20px 18px; }
+            .about-cta-banner { padding: 34px 20px; }
+        }
+    </style>
 </head>
 
 <body data-base-url="/bointernational-html/">
     <header class="site-header " id="siteHeader">
         <div class="container header-inner"> <button type="button" class="hamburger-btn" id="mobileMenuToggle"
                 aria-label="Toggle navigation" aria-expanded="false"> <span class="hamburger-icon">☰</span> </button> <a
-                href="./" class="brand-logo" aria-label="Bo International Home"> <img src="assets/images/logos/logo.png"
-                    alt="Bo International's Logo" width="69" height="69"> </a>
+                href="./" class="brand-logo" aria-label="LBH International Home"> <img
+                    src="assets/images/logos/logo.png" alt="LBH International's Logo" width="69" height="69"> </a>
             <nav class="desktop-nav" aria-label="Primary Navigation">
                 <ul class="nav-list">
                     <li class=""> <a href="./">Home</a> </li>
@@ -74,7 +92,7 @@
                     </li>
                 </ul>
             </nav>
-            <div class="header-actions"> <a href="tel:+919311646267" class="header-call-btn">Call : +91 9311646267</a>
+            <div class="header-actions"> <a href="tel:+917089091894" class="header-call-btn">Call : +91 7089091894</a>
                 <a href="search" class="header-search-btn" aria-label="Search"> <svg width="20" height="20"
                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
                         stroke-linejoin="round">
@@ -131,24 +149,26 @@
             </ul>
         </div>
     </header>
-    <main id="mainContent">
+        <main id="mainContent">
         <section class="inner-hero about-hero-sec"
             style="background-image: url('assets/images/banners/about-banner.jpg');">
             <div class="hero-overlay"></div>
             <div class="container hero-content">
-                <span class="eyebrow-label" style="color: var(--green);">About LBH INTERNATIONAL</span>
+                <span class="eyebrow-label" style="color: var(--green);">About LBH International</span>
                 <h1>The People Behind Your Products</h1>
-                <p>Every beauty and personal care brand begins with an idea. It could be a skincare product you have
-                    always wanted to create, a hair care range inspired by natural ingredients, or a fragrance that
-                    tells your brand’s story. At LBH INTERNATIONAL, we help you turn those ideas into products your
-                    customers can enjoy every day.</p>
-                <p>We specialize in private label manufacturing, contract manufacturing, and custom formulation for
-                    beauty, cosmetics, and personal care products. From selecting ingredients and developing
-                    formulations to designing packaging and manufacturing the finished product, our team works closely
-                    with you throughout the process.</p>
-                <p>Whether you are launching your first product or expanding an established brand, we take the time to
-                    understand your requirements, your customers, and the direction you want your business to grow in.
-                </p>
+                <p>Every successful brand begins with an idea and a commitment to delivering something valuable to its
+                    customers. At LBH International, we help businesses bring those ideas to life through thoughtful
+                    product development, quality manufacturing and personalised solutions.</p>
+                <p>Established on 25 December 2020, LBH International began its journey with a vision of making quality
+                    manufacturing accessible to businesses of all sizes. We specialise in private label manufacturing,
+                    third-party manufacturing, contract manufacturing and custom product formulation across beauty,
+                    cosmetics, skincare, hair care, herbal, Ayurvedic, personal care and wellness categories.</p>
+                <p>Whether you are launching your first product, expanding an existing product range or exploring a
+                    completely new category, our team works closely with you to understand your requirements, brand
+                    identity and customer expectations.</p>
+                <p>From ingredient selection and formulation development to manufacturing, packaging and final product
+                    preparation, we aim to make every stage of your journey easier, more transparent and more
+                    dependable.</p>
             </div>
         </section>
 
@@ -184,25 +204,57 @@
                 <div class="about-ceo-media text-center">
                     <div class="about-ceo-photo-wrap">
                         <span class="about-ceo-bar about-ceo-bar-top" aria-hidden="true"></span>
-                        <img src="assets/images/common/aayush-gupta.jpg"
-                            alt="Aayush Gupta - Chief Executive Officer, Bo International" loading="lazy">
+                        <img src="assets/images/common/rajesh-bhamuriya.png"
+                            alt="Mr. Rajesh Bhamuriya - Chief Executive Officer, LBH International" loading="lazy">
                     </div>
-                    <p class="about-ceo-name"><strong>Aayush Gupta</strong><br><span>Chief Executive Officer, Bo
-                            International</span></p>
+                    <p class="about-ceo-name"><strong>Mr. Rajesh Bhamuriya</strong><br><span>Chief Executive Officer,
+                            LBH International</span></p>
                     <span class="about-ceo-bar about-ceo-bar-bottom" aria-hidden="true"></span>
                 </div>
                 <div class="about-ceo-body">
-                    <span class="about-ceo-eyebrow">A Message from Our CEO</span>
-                    <h2>Your Ideas Deserve the Right Manufacturing Partner</h2>
-                    <p>“Starting a beauty or personal care brand comes with many decisions. Which ingredients should you
-                        choose? What should your product feel like? How do you find packaging that represents your
-                        brand? These are some of the questions we help our clients answer every day.</p>
-                    <p>At Bo International, we want to make the manufacturing process easier to understand and manage.
-                        Our team works with you to develop formulations, select suitable ingredients, explore packaging
-                        options, and create a visual identity that reflects your brand.</p>
-                    <p>What I enjoy most about this journey is seeing an idea discussed during an initial conversation
-                        eventually become a finished product that customers pick up, use, and come back for.</p>
-                    <p>As your business grows, we look forward to growing alongside you.”</p>
+                    <span class="about-ceo-eyebrow">About Our CEO</span>
+                    <h2>Mr. Rajesh Bhamuriya</h2>
+                    <p>Mr. Rajesh Bhamuriya is the driving force behind the vision and manufacturing philosophy of LBH
+                        International. His approach to manufacturing is rooted in a deep understanding of product
+                        quality, customer expectations and the responsibility that comes with creating products people
+                        use every day.</p>
+                    <p>He believes that the true value of a manufacturing company lies in the quality it delivers, the
+                        consistency it maintains and the trust it earns from its customers.</p>
+                    <p>Under his leadership, LBH International focuses on bringing together traditional knowledge, modern
+                        manufacturing practices, continuous research and thoughtful product development to meet the
+                        diverse needs of brands across different industries.</p>
+                    <p>His vision extends beyond manufacturing finished products. He aims to build an organisation where
+                        every business, regardless of its size, has the opportunity to develop high-quality products
+                        that reflect its values and strengthen its relationship with customers.</p>
+                    <p>For Mr. Rajesh Bhamuriya, quality is a responsibility that begins with the selection of raw
+                        materials and continues through every stage of manufacturing, packaging and delivery. His
+                        long-term vision is to establish LBH International as a trusted manufacturing partner
+                        recognised for quality, innovation, transparency and lasting business relationships.</p>
+
+                    <div class="about-ceo-message-card">
+                        <span class="about-ceo-eyebrow" style="margin-bottom: 6px; display: inline-block;">A Message from
+                            Our CEO</span>
+                        <h3>Every Brand Deserves a Manufacturing Partner That Cares About Quality</h3>
+                        <blockquote>
+                            <p>“When a customer chooses a product, they place their trust in the brand behind it. As a
+                                manufacturer, we share the responsibility of protecting that trust.</p>
+                            <p>At LBH International, my vision has always been to create a manufacturing environment
+                                where quality remains at the heart of every decision we make. From the raw materials we
+                                select to the final product we deliver, every detail deserves our attention.</p>
+                            <p>I believe that every entrepreneur and every business deserves access to quality
+                                manufacturing, whether they are starting their journey with a single product or managing
+                                an established brand with an extensive product range.</p>
+                            <p>We want to understand your ideas, recognise your challenges and work alongside you to
+                                develop products that you can confidently introduce to their customers.</p>
+                            <p>Our greatest achievement would be to see the brands we manufacture for grow, earn
+                                customer loyalty and build a lasting reputation for quality.</p>
+                            <p>As we continue to grow, our commitment remains the same. To deliver the best quality we
+                                can, continuously improve our manufacturing capabilities and build relationships that
+                                stand the test of time.”</p>
+                        </blockquote>
+                        <p class="about-ceo-sig"><strong>Mr. Rajesh Bhamuriya</strong><br>Chief Executive Officer, LBH
+                            International</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -211,36 +263,36 @@
             <div class="container split-2col">
                 <div class="split-body">
                     <h2>What We Do</h2>
-                    <p>At Bo International, we develop and manufacture beauty, skincare, hair care, cosmetics and
-                        personal care products for businesses looking to build their own product ranges.</p>
-                    <p>Our journey began in 2013 with a simple idea of making product development and manufacturing more
-                        accessible to businesses with different needs, budgets and ambitions.</p>
-                    <p>Today, our headquarters are located in Udyog Vihar Phase V, Gurugram, and our manufacturing
-                        facility covers 1,30,000 sq. ft. Our team brings together formulation specialists, production
-                        professionals, quality experts, packaging designers and business development executives who work
-                        towards a common goal of creating products that reflect each client's vision.</p>
-                    <p>We understand that every brand has its own identity. Some businesses prefer products inspired by
-                        traditional ingredients, while others are looking for modern formulations, distinctive textures
-                        or innovative packaging.</p>
-                    <p>We work around these preferences to create products that feel right for your brand and your
-                        customers.</p>
+                    <p>At LBH International, we provide end-to-end product development and manufacturing solutions for
+                        businesses looking to create, launch and expand their own product ranges.</p>
+                    <p>Our journey began on 25 December 2020 with a commitment to helping businesses access dependable
+                        manufacturing solutions tailored to their individual requirements.</p>
+                    <p>Our manufacturing expertise covers beauty, cosmetics, herbal, Ayurvedic, personal care, grooming
+                        and wellness products. We also work with businesses from other product categories based on
+                        their specific manufacturing and formulation requirements.</p>
+                    <p>We understand that every brand has its own identity, target audience and business objectives. Some
+                        brands are inspired by traditional Ayurvedic practices, while others prefer modern cosmetic
+                        formulations, botanical ingredients or innovative product formats. Our team works around these
+                        preferences to develop products that complement your brand identity and meet the expectations
+                        of your customers.</p>
+                    <h3 style="margin: 20px 0 6px; font-size: 18px;">Our Expertise</h3>
+                    <ul class="check-bullet-list about-expertise-grid">
+                        <li>Private Label Manufacturing</li>
+                        <li>Third-Party Manufacturing</li>
+                        <li>Contract Manufacturing</li>
+                        <li>Custom Product Formulation</li>
+                        <li>Cosmetic Manufacturing</li>
+                        <li>Herbal and Ayurvedic Product Manufacturing</li>
+                        <li>Research and Product Development</li>
+                        <li>Raw Material and Ingredient Sourcing</li>
+                        <li>Product Sampling and Development</li>
+                        <li>Packaging and Design</li>
+                        <li>Branding and Labelling</li>
+                        <li>Quality Control and Testing</li>
+                    </ul>
                 </div>
                 <div class="split-media">
-                    <img src="assets/images/common/what-we-do.jpg" alt="What We Do">
-                    <div class="about-expertise-box mt-4">
-                        <h3>Our Expertise</h3>
-                        <ul class="cf-arrow-list">
-                            <li>Private Label Manufacturing</li>
-                            <li>Contract Manufacturing</li>
-                            <li>Custom Product Formulation</li>
-                            <li>Research and Product Development</li>
-                            <li>Ingredient Sourcing</li>
-                            <li>Product Packaging and Design</li>
-                            <li>Branding and Labelling</li>
-                            <li>Essential Oils and Fragrance Development</li>
-                            <li>Quality Control and Testing</li>
-                        </ul>
-                    </div>
+                    <img src="assets/images/common/what-we-do.jpg" alt="What We Do at LBH International" loading="lazy">
                 </div>
             </div>
         </section>
@@ -249,52 +301,50 @@
             <div class="container">
                 <div class="section-header text-center">
                     <h2>Our Core Values</h2>
-                    <p>The way we work is shaped by the relationships we build with our clients, the responsibility we
-                        take for our products and the everyday decisions we make as a team. These six values guide us
-                        throughout our manufacturing process.</p>
+                    <p>Our values influence the way we develop products, work with our clients and approach our
+                        responsibilities as a manufacturing partner.</p>
                 </div>
-                <div class="about-values-detail-grid">
+                <div class="values-grid-6 about-values-detail-grid">
+                    <div class="value-card">
+                        <img src="assets/images/icons/hi-stand-icon.png" alt="Quality First">
+                        <h3>Quality First</h3>
+                        <p>Quality is at the center of our manufacturing philosophy. From selecting suitable raw
+                            materials to reviewing finished products, we pay attention to the details that contribute
+                            to product quality and consistency.</p>
+                    </div>
                     <div class="value-card">
                         <img src="assets/images/icons/innvo-icon.png" alt="Innovation">
                         <h3>Innovation</h3>
-                        <p>Customer preferences change, new ingredients emerge and the beauty industry continues to
-                            evolve. We stay curious, explore new possibilities and look for practical ways to improve
-                            our formulations, packaging and manufacturing processes.</p>
+                        <p>Customer preferences and market requirements continue to evolve. We explore new ingredients,
+                            formulations, product concepts and manufacturing techniques to help brands adapt to these
+                            changes.</p>
                     </div>
                     <div class="value-card">
-                        <img src="assets/images/icons/stratg-icon.png" alt="Strategy">
-                        <h3>Strategy</h3>
-                        <p>A successful product begins with understanding the people who will use it. Before we start
-                            development, we consider your target audience, product requirements, market positioning and
-                            business objectives.</p>
+                        <img src="assets/images/icons/trust-icon.png" alt="Customer Commitment">
+                        <h3>Customer Commitment</h3>
+                        <p>We take the time to understand our clients, their business goals and the expectations of
+                            their customers. This helps us develop solutions that are relevant to their individual
+                            needs.</p>
                     </div>
                     <div class="value-card">
-                        <img src="assets/images/icons/grow-icon.png" alt="Growth">
-                        <h3>Growth</h3>
-                        <p>We believe in building relationships that grow over time. Whether you are introducing your
-                            first skincare product or expanding into a new category, we want to support your business at
-                            every stage.</p>
+                        <img src="assets/images/icons/stratg-icon.png" alt="Integrity and Transparency">
+                        <h3>Integrity and Transparency</h3>
+                        <p>We believe that honest communication, realistic commitments, and transparency throughout the
+                            manufacturing process are essential to building lasting business relationships.</p>
                     </div>
                     <div class="value-card">
-                        <img src="assets/images/icons/hi-stand-icon.png" alt="High Standards">
-                        <h3>High Standards</h3>
-                        <p>The quality of a finished product depends on hundreds of small decisions. From selecting raw
-                            materials to checking the final packaging, we pay attention to the details that influence
-                            product quality and consistency.</p>
+                        <img src="assets/images/icons/grow-icon.png" alt="Continuous Improvement">
+                        <h3>Continuous Improvement</h3>
+                        <p>We recognize that there is always room for improvement. We aim to strengthen our
+                            manufacturing processes, expand our knowledge and refine our approach to product
+                            development.</p>
                     </div>
                     <div class="value-card">
-                        <img src="assets/images/icons/team-icon.png" alt="Teamwork">
-                        <h3>Teamwork</h3>
-                        <p>Creating a product requires different skills and perspectives. Our formulation experts,
-                            designers, production teams and quality professionals work together, sharing ideas and
-                            solving problems throughout the process.</p>
-                    </div>
-                    <div class="value-card">
-                        <img src="assets/images/icons/trust-icon.png" alt="Trust">
-                        <h3>Trust</h3>
-                        <p>We believe good business relationships begin with honest conversations. Clear communication,
-                            realistic commitments and transparency help us build lasting relationships with our clients,
-                            suppliers and partners.</p>
+                        <img src="assets/images/icons/team-icon.png" alt="Growing Together">
+                        <h3>Growing Together</h3>
+                        <p>We measure our progress through the relationships we build and the growth of the brands we
+                            work with. Our aim is to become a dependable manufacturing partner throughout your business
+                            journey.</p>
                     </div>
                 </div>
             </div>
@@ -303,33 +353,32 @@
         <section class="section-pad dark-banner-sec"
             style="background-image: url('assets/images/common/our-mission-bg.jpg');">
             <div class="hero-overlay"></div>
-            <div class="container hero-content">
-                <div class="section-header light text-center">
-                    <h2>Our Vision &amp; Mission</h2>
-                    <p>We believe that everyone deserves access to thoughtfully developed beauty and personal care
-                        products. Our vision and mission reflect how we want to contribute to the industry and the
-                        businesses we work with.</p>
+            <div class="container" style="position:relative; z-index:2;">
+                <div class="section-header text-center">
+                    <h2 style="color:#fff;">Our Vision &amp; Mission</h2>
+                    <p style="color:rgba(255,255,255,0.88); max-width:760px; margin:10px auto 0;">At LBH International,
+                        our vision and mission reflect our commitment to quality manufacturing, responsible product
+                        development and the long-term success of our business partners.</p>
                 </div>
                 <div class="about-vm-grid">
                     <div class="about-vm-card">
                         <h3>Our Vision</h3>
-                        <p>Our vision is to become a trusted manufacturing partner for beauty and personal care brands
-                            around the world.</p>
-                        <p>We want to help businesses reach new markets, explore new product categories and create
-                            products that become a familiar part of their customers’ everyday routines.</p>
-                        <p>As we grow, we aim to continue improving our manufacturing capabilities, exploring new
-                            ingredients and developing formulations that meet changing consumer preferences.</p>
+                        <p>Our vision is to become a globally trusted manufacturing partner for beauty, cosmetics,
+                            herbal, Ayurvedic, personal care, wellness and other consumer product brands.</p>
+                        <p>Under the leadership of Mr. Rajesh Bhamuriya, we aspire to build a manufacturing organisation
+                            where quality, innovation and customer satisfaction guide every business decision.</p>
+                        <p>We want to create opportunities for emerging entrepreneurs, growing businesses and established
+                            companies to develop products they can confidently offer to their customers.</p>
                     </div>
                     <div class="about-vm-card">
                         <h3>Our Mission</h3>
-                        <p>Our mission is to make product development and manufacturing a simpler, more collaborative
-                            experience for businesses of all sizes.</p>
-                        <p>We work towards this by combining ingredient knowledge, formulation expertise, modern
-                            manufacturing techniques and practical packaging solutions.</p>
-                        <p>We also aim to give our clients the guidance they need to make informed decisions about their
-                            products, from the earliest stages of development to the final production run.</p>
-                        <p>We believe the strongest business relationships are built over time, through consistent work,
-                            honest communication and shared success.</p>
+                        <p>Our mission is to provide reliable, accessible and customer-focused manufacturing solutions
+                            that help businesses transform their ideas into market-ready products.</p>
+                        <p>We aim to achieve this through careful ingredient selection, research-driven product
+                            development, consistent manufacturing practices, suitable packaging solutions and continuous
+                            quality improvement.</p>
+                        <p>We are committed to understanding the unique requirements of every brand and supporting its
+                            journey from the initial product concept to commercial production.</p>
                     </div>
                 </div>
             </div>
@@ -338,146 +387,65 @@
         <section class="section-pad">
             <div class="container split-2col">
                 <div class="split-media">
-                    <img src="assets/images/common/manufacturing-lt.jpg" alt="Manufacturing Excellence">
+                    <img src="assets/images/common/manufacturing-lt.jpg" alt="Manufacturing Excellence" loading="lazy">
                 </div>
                 <div class="split-body">
                     <h2>Manufacturing Excellence</h2>
-                    <h3 class="accent-sub">Supporting 500+ Brands Worldwide</h3>
-                    <p>When a customer purchases a product for the second or third time, they expect the same texture,
-                        fragrance, appearance and overall experience they enjoyed the first time. Maintaining that
-                        consistency is an important part of what we do at Bo International.</p>
-                    <p>Our manufacturing process brings together product research, ingredient selection, formulation
-                        development, production, packaging and quality checks.</p>
-                    <p>We work with businesses across a wide range of beauty, cosmetic and personal care categories,
-                        offering manufacturing solutions based on their individual product requirements.</p>
-                    <p>Whether you need an existing formulation customised for your brand or a completely new product
-                        developed around a specific ingredient, our team works with you to explore the possibilities.
-                    </p>
+                    <h3 class="accent-sub">Quality in Every Product. Consistency in Every Batch.</h3>
+                    <p>When customers purchase a product for the second or third time, they expect the same quality,
+                        texture, fragrance and overall experience that encouraged them to return.</p>
+                    <p>At LBH International, we understand how important this consistency is to the reputation of your
+                        brand. Our manufacturing approach brings together research, raw material selection, formulation
+                        development, product sampling, production, packaging and quality checks.</p>
+                    <p>Whether you are looking to customise an existing formulation or develop a completely new product,
+                        our team works closely with you to understand your expectations and manufacturing
+                        requirements.</p>
+                    <p>Our objective is to help you build a product range that your customers can recognise, appreciate
+                        and trust.</p>
                 </div>
             </div>
         </section>
+
         <section class="section-pad bg-soft">
             <div class="container">
                 <div class="section-header text-center">
                     <h2>Products We Manufacture</h2>
-                    <p>Our manufacturing capabilities cover a wide range of everyday beauty, grooming and wellness
-                        products.</p>
+                    <p>We work across a diverse range of product categories to support the evolving requirements of
+                        different brands and businesses.</p>
                 </div>
                 <div class="about-products-grid">
+                    <a href="products" class="about-cat-pill">Beauty and Cosmetic Products</a>
                     <a href="product-category/skincare" class="about-cat-pill">Skincare Products</a>
                     <a href="product-category/haircare" class="about-cat-pill">Hair Care Products</a>
-                    <a href="product-category/mens-grooming" class="about-cat-pill">Men's Grooming Products</a>
-                    <a href="product-category/bath-and-shower" class="about-cat-pill">Bath &amp; Shower Products</a>
-                    <a href="product-category/intimate-care" class="about-cat-pill">Intimate Care Products</a>
-                    <a href="product-category/ayurvedic-products" class="about-cat-pill">Personal Wellness Products</a>
+                    <a href="product-category/ayurvedic-products" class="about-cat-pill">Herbal Products</a>
                     <a href="product-category/ayurvedic-products" class="about-cat-pill">Ayurvedic Products</a>
+                    <a href="products" class="about-cat-pill">Personal Care Products</a>
+                    <a href="product-category/mens-grooming" class="about-cat-pill">Men's Grooming Products</a>
+                    <a href="product-category/bath-and-shower" class="about-cat-pill">Bath and Body Care Products</a>
+                    <a href="product-category/intimate-care" class="about-cat-pill">Intimate Care Products</a>
+                    <a href="product-category/ayurvedic-products" class="about-cat-pill">Health and Wellness
+                        Products</a>
+                    <a href="product-category/natural-oils" class="about-cat-pill">Natural Oils and Botanical
+                        Products</a>
+                    <a href="custom-formulation" class="about-cat-pill">Customised Products Based on Brand
+                        Requirements</a>
                 </div>
             </div>
         </section>
 
         <section class="section-pad">
-            <div class="container split-2col">
-                <div class="split-body">
-                    <h2>Natural Ingredients and Essential Oils</h2>
-                    <p>Nature has always been an important source of inspiration for the beauty and personal care
-                        industry. Many of the ingredients used in everyday skincare, hair care and fragrance products
-                        come from flowers, leaves, seeds, fruits and other botanical sources.</p>
-                    <p>At Bo International, we work with a variety of natural ingredients and oils, carefully selecting
-                        them according to their intended use, characteristics and suitability for different
-                        formulations.</p>
-                    <p><strong>Our range includes:</strong></p>
-                    <ul class="cf-arrow-list">
-                        <li>Essential Oils</li>
-                        <li>Floral Absolute Oils</li>
-                        <li>Fragrance Oils</li>
-                        <li>Carrier Oils</li>
-                        <li>Botanical Extracts</li>
-                        <li>Natural Butters</li>
-                        <li>Herbal Ingredients</li>
-                    </ul>
-                    <p class="mt-2">We consider factors such as ingredient quality, composition, aroma, texture and
-                        compatibility while developing each formulation.</p>
-                </div>
-                <div class="split-media">
-                    <img src="assets/images/categories/Aromatherapy-Range.jpg"
-                        alt="Natural Ingredients and Essential Oils" loading="lazy">
-                </div>
-            </div>
-        </section>
-
-        <section class="section-pad bg-soft text-center">
             <div class="container">
-                <div class="section-header">
-                    <h2>Our Global Presence</h2>
-                    <h3 class="accent-sub">Working with Brands Across 50+ Countries</h3>
-                    <p>Beauty routines differ from one part of the world to another. Climate, lifestyle, cultural
-                        preferences and local market trends all influence the products people choose.</p>
-                    <p>A lightweight moisturiser may appeal to customers living in a humid climate, while consumers in
-                        colder regions may prefer a richer cream. Similarly, fragrance preferences, packaging styles and
-                        ingredient choices can vary considerably across markets.</p>
-                    <p>At Bo International, we work with businesses to understand these differences and develop products
-                        suited to their target customers.</p>
-                    <p>Our growing network of clients and business partners allows us to explore new markets, learn from
-                        different consumer preferences and continue expanding our manufacturing expertise.</p>
-                    <p><strong>Wherever your customers are, we want to help you create products that feel relevant to
-                            their everyday lives.</strong></p>
-                </div>
-                <img src="assets/images/common/map2.jpg" alt="Global Map" class="export-map-img">
-            </div>
-        </section>
-
-        <section class="section-pad">
-            <div class="container">
-                <div class="section-header text-center">
-                    <h2>Quality Assurance</h2>
-                    <h3 class="accent-sub">Quality Begins Long Before Production</h3>
-                    <p>A finished product is only as good as the ingredients, processes and attention that go into
-                        making it. At Bo International, quality assurance begins with the selection of raw materials and
-                        continues throughout formulation, manufacturing, filling and packaging.</p>
-                    <p>Our quality control team works closely with formulation and production professionals to check
-                        that products meet their agreed specifications and applicable quality requirements.</p>
-                </div>
-                <div class="about-qa-grid">
-                    <div class="step-card">
-                        <h3>Raw Material Selection</h3>
-                        <p>Every ingredient serves a purpose in a formulation. We evaluate raw materials based on their
-                            identity, quality, composition and suitability before introducing them into the
-                            manufacturing process.</p>
+                <div class="about-cta-banner">
+                    <h2>Let's Build Your Brand Together</h2>
+                    <p>Every brand has a different story, a different ambition and a different journey. At LBH
+                        International, we look forward to understanding yours.</p>
+                    <p>Whether you have a product idea, an existing formulation or plans to expand your business into a
+                        new category, our team is here to explore the possibilities with you.</p>
+                    <p><strong>Your Vision. Our Manufacturing Expertise. A Shared Commitment to Quality.</strong></p>
+                    <div style="margin-top: 24px;">
+                        <button type="button" class="btn-submit-primary js-open-quote-modal">Get in Touch With Our
+                            Team</button>
                     </div>
-                    <div class="step-card">
-                        <h3>Product Formulation and Testing</h3>
-                        <p>During product development, our team evaluates characteristics such as texture, appearance,
-                            fragrance, consistency and stability. These checks help us identify areas that need
-                            improvement before moving towards larger production batches.</p>
-                    </div>
-                    <div class="step-card">
-                        <h3>Manufacturing and Hygiene</h3>
-                        <p>We follow established production procedures and hygiene practices to maintain an organised
-                            manufacturing environment and reduce the risk of contamination.</p>
-                    </div>
-                    <div class="step-card">
-                        <h3>Batch-to-Batch Consistency</h3>
-                        <p>Customers expect a familiar experience whenever they purchase a product. We monitor
-                            production batches against agreed specifications to help maintain consistency in appearance,
-                            texture and other relevant product characteristics.</p>
-                    </div>
-                    <div class="step-card">
-                        <h3>Packaging Inspection</h3>
-                        <p>Packaging plays an important role in protecting a formulation and making it convenient to
-                            use. Our team checks packaging compatibility, filling accuracy, sealing, labelling and
-                            overall presentation before dispatch.</p>
-                    </div>
-                    <div class="step-card">
-                        <h3>Final Quality Checks</h3>
-                        <p>Before a product leaves our facility, it goes through the required quality checks to confirm
-                            that it meets the specifications agreed upon during development.</p>
-                    </div>
-                </div>
-                <div class="text-center mt-4">
-                    <p><strong>Our approach is simple. We want our clients to feel confident about putting their name on
-                            the products we manufacture.</strong></p>
-                    <button type="button" class="btn-submit-primary js-open-quote-modal mt-2">Request a Quote
-                        &rarr;</button>
                 </div>
             </div>
         </section>
@@ -489,9 +457,6 @@
                 <form class="quote-grid-form quote-inline-card js-ajax-form" action="#" method="post">
                     <div class="text-bold">
                         <h2>Let's Create Your Next Product Together</h2>
-                        <p>Have a product idea in mind? Perhaps you already know the ingredients you want to use, or you
-                            are still exploring which product category would be right for your brand. Either way, we
-                            would love to hear from you.</p>
                         <p>Tell us a little about your business, the products you are interested in and what you would
                             like to achieve. Our team will help you explore formulation options, packaging
                             possibilities, manufacturing requirements and the next steps towards launching your product.
@@ -537,6 +502,7 @@
                         </select>
                         <select name="order_quantity">
                             <option value="">Estimated Order Quantity</option>
+                            <option>1000 to 2000 pcs</option>
                             <option>2000 to 5000 pcs</option>
                             <option>5000 to 9000 pcs</option>
                             <option>More than 10000 pcs</option>
@@ -561,8 +527,8 @@
     <footer class="site-footer">
         <div class="footer-top-bar">
             <div class="container footer-top-inner">
-                <div class="footer-brand"> <img src="assets/images/logos/logo.png" alt="Bo International" width="72"
-                        height="72"> <span>Bo International</span> </div>
+                <div class="footer-brand"> <img src="assets/images/logos/logo.png" alt="LBH International" width="72"
+                        height="72"> <span>LBH International</span> </div>
                 <form class="newsletter-form js-ajax-form" action="#" method="post"> <input type="email" name="email"
                         placeholder="Your email address" required autocomplete="email"> <button type="submit"
                         class="btn-green-pill">SIGN UP</button> <span class="form-feedback" aria-live="polite"></span>
@@ -573,24 +539,12 @@
             <div class="container footer-grid">
                 <div class="footer-col">
                     <h4>Contact &amp; Addresses</h4>
-                    <p><strong>Corporate Address:</strong><br>870, JMG Tower, Phase V, Udyog Vihar, Sector 19, Gurugram,
-                        Haryana, India - 122016</p>
-                    <p><strong>Warehouse Address:</strong><br>Plot No 1A, Street No-2, Sec 4, Model Economic Township,
-                        Jhajjar, Haryana, India - 124103</p>
-                    <p><strong>Email:</strong> <a href="mailto:info@bointernational.net">info@bointernational.net</a>
+                    <p><strong>Factory Address:</strong><br>29 bardan mandi palda, Indore, Madhya Pradesh 452016</p>
+                    <p><strong>Email:</strong> <a
+                            href="mailto:lbhinternational@gmail.com">lbhinternational@gmail.com</a>
                     </p>
-                    <p><strong>Phone:</strong> <a href="tel:+919311646267">+91 9311646267</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+917089091894">+91 7089091894</a></p>
                     <p><strong>Timings:</strong> 10:00 am to 7:00 pm (Mon-Sat)</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Global Presence</h4>
-                    <ul class="footer-links">
-                        <li><a href="global-presence/private-label-cosmetics-usa">USA</a></li>
-                        <li><a href="global-presence/private-label-cosmetics-uk">UK</a></li>
-                        <li><a href="global-presence/private-label-cosmetics-turkey">TURKEY</a></li>
-                        <li><a href="global-presence/private-label-cosmetics-malaysia">MALAYSIA</a></li>
-                        <li><a href="global-presence/private-label-cosmetics-uae">UAE</a></li>
-                    </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Products</h4>
@@ -599,7 +553,6 @@
                         <li><a href="product-category/haircare">HAIR CARE</a></li>
                         <li><a href="product-category/mens-grooming">MEN'S GROOMING</a></li>
                         <li><a href="product-category/bath-and-shower">BATH &amp; SHOWER</a></li>
-                        <li><a href="product-category/perfumes">PERFUMES</a></li>
                         <li><a href="products">EXPLORE MORE</a></li>
                     </ul>
                 </div>
@@ -611,8 +564,7 @@
                         <li><a href="custom-formulation">CUSTOM FORMULATION</a></li>
                         <li><a href="https://www.bointernational.net/wp-content/uploads/2023/07/BO-International-Brochure.pdf"
                                 target="_blank" rel="noopener">PRODUCT BROCHURE</a></li>
-                        <li><a href="https://www.bointernational.net/wp-content/uploads/2025/08/Perfume-Catalogue.pdf"
-                                target="_blank" rel="noopener">PERFUME CATALOGUE</a></li>
+
                     </ul>
                 </div>
             </div>
@@ -677,6 +629,7 @@
                         <option>Other</option>
                     </select> <select name="order_quantity">
                         <option value="">Select Order Quantity</option>
+                        <option>1000 to 2000 pcs</option>
                         <option>2000 to 5000 pcs</option>
                         <option>5000 to 9000 pcs</option>
                         <option>More than 10000 pcs</option>

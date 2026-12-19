@@ -217,26 +217,121 @@
         });
     });
 
-    // 8. Static Client-Side Form Handling (Zero backend dependency)
+    // 8. Common AJAX Form Handling (submits all .js-ajax-form forms to CRM endpoint)
+    var ENQUIRY_ENDPOINT = window.BO_ENQUIRY_URL || 'https://crm.wizotork.com/lbhinternational';
+
+    function getFieldVal(form, names) {
+        for (var i = 0; i < names.length; i++) {
+            var el = form.querySelector('[name="' + names[i] + '"]');
+            if (el && el.value != null) {
+                var val = String(el.value).trim();
+                if (val) return val;
+            }
+        }
+        return '';
+    }
+
+    function buildEnquiryPayload(form) {
+        var fName = getFieldVal(form, ['f_name', 'first_name']);
+        var lName = getFieldVal(form, ['l_name', 'last_name']);
+        if (!fName) {
+            var fullName = getFieldVal(form, ['full_name', 'name']);
+            if (fullName) {
+                var parts = fullName.split(/\s+/);
+                fName = parts.shift() || '';
+                if (!lName) lName = parts.join(' ');
+            }
+        }
+        var enquiryText = getFieldVal(form, ['enquiry', 'message']);
+        if (!enquiryText && form.classList.contains('newsletter-form')) {
+            enquiryText = 'Newsletter Signup';
+        }
+
+        var params = new URLSearchParams();
+        params.append('f_name', fName);
+        params.append('l_name', lName);
+        params.append('email', getFieldVal(form, ['email']));
+        params.append('phone', getFieldVal(form, ['phone']));
+        params.append('company', getFieldVal(form, ['company', 'business_name']));
+        params.append('product', getFieldVal(form, ['product', 'product_name', 'product_category']));
+        params.append('country', getFieldVal(form, ['country']));
+        params.append('order_quantity', getFieldVal(form, ['order_quantity']));
+        params.append('brand_type', getFieldVal(form, ['brand_type', 'service_required']));
+        params.append('enquiry', enquiryText);
+        return params;
+    }
+
     document.querySelectorAll('.js-ajax-form').forEach(function (form) {
         form.addEventListener('submit', function (e) {
             e.preventDefault();
             var feedback = form.querySelector('.form-feedback');
+            var submitBtn = form.querySelector('[type="submit"]');
             var requiredInputs = form.querySelectorAll('[required]');
             var valid = true;
             requiredInputs.forEach(function (inp) {
                 if (!inp.value.trim()) valid = false;
             });
-            if (feedback) {
-                if (valid) {
-                    feedback.textContent = 'Thank you! Your enquiry has been received. Our team will contact you shortly.';
-                    feedback.style.color = '#5c8312';
-                    form.reset();
-                } else {
+
+            if (!valid) {
+                if (feedback) {
                     feedback.textContent = 'Please fill in all required fields.';
                     feedback.style.color = '#c0392b';
                 }
+                return;
             }
+
+            var origBtnText = submitBtn ? submitBtn.textContent : '';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Submitting...';
+            }
+            if (feedback) {
+                feedback.textContent = 'Sending your request...';
+                feedback.style.color = '#555';
+            }
+
+            fetch(ENQUIRY_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'
+                },
+                body: buildEnquiryPayload(form).toString()
+            })
+                .then(function (res) {
+                    if (!res.ok) {
+                        throw new Error('HTTP ' + res.status);
+                    }
+                    return res.text().then(function (txt) {
+                        try {
+                            return JSON.parse(txt);
+                        } catch (err) {
+                            return { success: true };
+                        }
+                    });
+                })
+                .then(function (data) {
+                    if (data && (data.success === false || data.status === false)) {
+                        throw new Error(data.message || 'Submission failed');
+                    }
+                    if (feedback) {
+                        feedback.textContent = (data && data.message) || 'Thank you! Your enquiry has been received. Our team will contact you shortly.';
+                        feedback.style.color = '#5c8312';
+                    }
+                    form.reset();
+                })
+                .catch(function (err) {
+                    console.error('Form submit error:', err);
+                    if (feedback) {
+                        feedback.textContent = 'Unable to submit right now. Please try again.';
+                        feedback.style.color = '#c0392b';
+                    }
+                })
+                .finally(function () {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = origBtnText;
+                    }
+                });
         });
     });
 
