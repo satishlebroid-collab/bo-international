@@ -1714,6 +1714,12 @@
     gap: 22px;
 }
 
+@media (min-width: 992px) {
+    .all-products .cat-cards-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
 .cat-product-card {
     display: flex;
     flex-direction: column;
