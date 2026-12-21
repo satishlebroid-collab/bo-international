@@ -29,6 +29,19 @@
     min-height: 240px;
 }
 
+.small-hero-privacy-policy {
+    padding: 65px 0 1px;
+    min-height: 145px;
+}
+
+.policy-content h2 {
+    color: #727271;
+    text-align: center;
+    margin-top: 24px;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
 .hero-overlay {
     position: absolute;
     inset: 0;

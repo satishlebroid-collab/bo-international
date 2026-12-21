@@ -182,11 +182,11 @@
 }
 
 @media (min-width: 992px) {
-    .pl-range-grid > .pl-range-item:last-child:nth-child(3n + 1) {
+    .pl-range-grid>.pl-range-item:last-child:nth-child(3n + 1) {
         grid-column: 1 / -1;
     }
 
-    .pl-range-grid > .pl-range-item:last-child:nth-child(3n + 1) .pl-range-list {
+    .pl-range-grid>.pl-range-item:last-child:nth-child(3n + 1) .pl-range-list {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 4px 28px;
@@ -1431,9 +1431,6 @@
     margin-bottom: 8px;
 }
 
-.policy-content {
-    max-width: 880px;
-}
 
 /* Custom 404 / Invalid URL Page UI */
 .error-404-section {
@@ -2224,6 +2221,7 @@
     .about-prod-list-grid {
         grid-template-columns: 1fr;
     }
+
     .about-prod-cat-card ol {
         grid-template-columns: 1fr;
     }
@@ -2355,16 +2353,19 @@
     display: flex;
     flex-direction: column;
 }
+
 .career-dept-card ul {
     padding-left: 18px;
     margin: 8px 0 16px;
     flex: 1;
 }
+
 .career-dept-card li {
     margin-bottom: 6px;
     font-size: 14.5px;
     color: var(--text);
 }
+
 .career-view-jobs {
     display: inline-block;
     font-size: 14px;
@@ -2372,6 +2373,7 @@
     color: var(--green-dark);
     margin-top: auto;
 }
+
 .career-view-jobs:hover {
     text-decoration: underline;
 }

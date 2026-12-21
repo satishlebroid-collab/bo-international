@@ -378,83 +378,10 @@
     // 10. Product Category Sidebar Accordion & Subcategory Routing (matches bointernational.net)
     function initCategorySidebar(catSidebarList) {
         if (!catSidebarList) return;
-        var baseUrl = BASE_URL;
-        var categorySubItems = {
-            'skincare': [
-                ['Face Serums', 'face-serums'],
-                ['Face Wash', 'face-wash'],
-                ['Moisturisers', 'moisturisers'],
-                ['Soaps', 'soaps'],
-                ['Gels', 'gels']
-            ],
-            'haircare': [
-                ['Herbal Shampoo Powder', 'herbal-shampoo-powder'],
-                ['Aloe Vera Gel', 'aloe-vera-gel'],
-                ['Lavender Powder', 'lavender-powder']
-            ],
-            'mens-grooming': [
-                ['1% Salicylic Acid Serum', '1-salicylic-acid-serum'],
-                ['10% Vitamin C, 5% Niacinamide Face Serum', '10-vitamin-c-5-niacinamide-face-serum'],
-                ['2% Kojic Acid Serum', '2-kojic-acid-serum'],
-                ['2% Kojic Acid Serum Soap', '2-kojic-acid-serum-soap'],
-                ['2% Salicylic Acid Acne Clear Face Wash', '2-salicylic-acid-acne-clear-face-wash'],
-                ['2% Vitamin B3 Brightening Face Wash Gel', '2-vitamin-b3-brightening-face-wash-gel'],
-                ['5% Vitamin B3 Serum', '5-vitamin-b3-serum'],
-                ['Aloe Vera Gel', 'aloe-vera-gel'],
-                ['Aloe Vera Gel Lavender', 'aloe-vera-gel-lavender'],
-                ['Foaming Face Wash Cleanser', 'foaming-face-wash-cleanser'],
-                ['Hyaluronic Acid Niacinamide Moisturiser Cream', 'hyaluronic-acid-niacinamide-moisturiser-cream'],
-                ['Instant Face Cleansing Mist', 'instant-face-cleansing-mist'],
-                ['Rice Water Radiance Face Wash', 'rice-water-radiance-face-wash'],
-                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
-                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap']
-            ],
-            'bath-and-shower': [
-                ['Epsom Salt', 'epsom-salt'],
-                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
-                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap']
-            ],
-            'intimate-care': [
-                ['No Discharge', 'no-discharge']
-            ],
-            'ayurvedic-products': [
-                ['Akarkara', 'akarkara'],
-                ['Akarkara Capsule', 'akarkara-capsule'],
-                ['Aloe Vera Gel', 'aloe-vera-gel'],
-                ['Ashwagandha Capsule', 'ashwagandha-capsule'],
-                ['Ashwagandha Powder', 'ashwagandha-powder'],
-                ['Dhatu Fire + Dhatu Sathi', 'dhatu-fire-dhatu-sathi'],
-                ['Face Pack Soap – Multani Mitti', 'face-pack-soap-multani-mitti'],
-                ['Gokshura Capsule', 'gokshura-capsule'],
-                ['Gudamrit', 'gudamrit'],
-                ['Gut Fire', 'gut-fire'],
-                ['Herbal Shampoo Powder', 'herbal-shampoo-powder'],
-                ['Kidney Stone', 'kidney-stone'],
-                ['Konch Beej Capsule', 'konch-beej-capsule'],
-                ['Trifala Powder', 'trifala-powder'],
-                ['Moringa Capsule', 'moringa-capsule'],
-                ['Moringa Powder Jar', 'moringa-powder-jar'],
-                ['Multani Mitti & Neem Face Pack Soap', 'multani-mitti-neem-face-pack-soap'],
-                ['Neem Karela Jamun Juice', 'neem-karela-jamun-juice'],
-                ['Neem Karela Jamun Powder', 'neem-karela-jamun-powder'],
-                ['No Discharge', 'no-discharge'],
-                ['Pain Relief Balm', 'pain-relief-balm'],
-                ['Safed Musli Capsule', 'safed-musli-capsule'],
-                ['Safed Musli Powder', 'safed-musli-powder'],
-                ['Shatavari Capsule', 'shatavari-capsule'],
-                ['Shilajit Capsule', 'shilajit-capsule'],
-                ['Shilajit Resin', 'shilajit-resin']
-            ]
-        };
 
         var pathParts = window.location.pathname.replace(/\/+$/, '').split('/');
         var catIdx = pathParts.indexOf('product-category');
         var activeCatSlug = (catIdx !== -1 && pathParts[catIdx + 1]) ? pathParts[catIdx + 1].replace(/\.html$/, '') : '';
-        var urlParams = new URLSearchParams(window.location.search);
-        var activeSubSlug = urlParams.get('sub') || ((catIdx !== -1 && pathParts[catIdx + 2]) ? pathParts[catIdx + 2].replace(/\.html$/, '') : '');
-        var activeSubLabel = '';
-
-        var chevronSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
 
         catSidebarList.querySelectorAll('.cat-sidebar-item').forEach(function (item) {
             var link = item.querySelector('.cat-sidebar-link');
@@ -462,96 +389,10 @@
 
             var href = link.getAttribute('href') || '';
             var slug = href.split('/').filter(Boolean).pop() || '';
-            var subItems = categorySubItems[slug] || [];
-
-            var chevron = link.querySelector('.cat-sidebar-chevron');
-            if (chevron) {
-                chevron.innerHTML = chevronSvg;
-            }
-
-            if (subItems.length > 0) {
-                var subUl = document.createElement('ul');
-                subUl.className = 'cat-sidebar-sublist';
-
-                subItems.forEach(function (entry) {
-                    var label = entry[0];
-                    var subSlug = entry[1];
-                    var li = document.createElement('li');
-                    var a = document.createElement('a');
-                    a.href = baseUrl + 'product-category/' + slug + '?sub=' + encodeURIComponent(subSlug);
-                    a.textContent = label;
-                    if (slug === activeCatSlug && subSlug === activeSubSlug) {
-                        a.classList.add('is-sub-active');
-                        activeSubLabel = label;
-                    }
-                    li.appendChild(a);
-                    subUl.appendChild(li);
-                });
-
-                item.appendChild(subUl);
-                var isCurrentCatOpen = (slug === activeCatSlug && activeSubSlug !== '');
-                if (isCurrentCatOpen) {
-                    item.classList.add('is-open');
-                }
-                link.setAttribute('aria-expanded', isCurrentCatOpen ? 'true' : 'false');
-
-                link.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    var wasOpen = item.classList.contains('is-open');
-                    catSidebarList.querySelectorAll('.cat-sidebar-item.is-open').forEach(function (openItem) {
-                        openItem.classList.remove('is-open');
-                        var openLink = openItem.querySelector('.cat-sidebar-link');
-                        if (openLink) openLink.setAttribute('aria-expanded', 'false');
-                    });
-                    if (!wasOpen) {
-                        item.classList.add('is-open');
-                        link.setAttribute('aria-expanded', 'true');
-                    }
-                });
+            if (activeCatSlug && slug === activeCatSlug) {
+                link.classList.add('is-active');
             }
         });
-
-        if (activeSubLabel) {
-            document.title = 'Private Label ' + activeSubLabel + ' Manufacturer | LBH International';
-            var heroH1 = document.querySelector('.cat-hero-inner h1');
-            var heroSub = document.querySelector('.cat-hero-sub');
-            var introH2 = document.querySelector('.cat-intro h2');
-            var introP = document.querySelector('.cat-intro p');
-            if (heroH1) heroH1.textContent = 'Private Label ' + activeSubLabel;
-            if (heroSub) heroSub.textContent = 'White Label ' + activeSubLabel + ' | ' + activeSubLabel + ' Manufacturer';
-            if (introH2) introH2.textContent = 'Explore A Wide Range of ' + activeSubLabel;
-            if (introP) {
-                introP.textContent = 'Explore custom-formulated private label ' + activeSubLabel + ' products crafted in our ISO 22716, WHO-GMP, and FDA-registered manufacturing facility. Every formulation is tailored to your brand requirements, target market, and packaging preferences.';
-            }
-
-            var cardsGrid = document.querySelector('.cat-cards-grid');
-            if (cardsGrid) {
-                var existingImgs = Array.prototype.map.call(cardsGrid.querySelectorAll('.cat-product-thumb img'), function (img) {
-                    var src = img.getAttribute('src') || '';
-                    return src.replace('Skin-Care-Range.jpg', 'Skin-Care-Range.png');
-                });
-                var fallbackImg = existingImgs[0] || (baseUrl + 'assets/images/categories/Skin-Care-Range.png');
-                var variantPrefixes = [
-                    'Private Label Herbal ',
-                    'Private Label Organic ',
-                    'Private Label Luxury ',
-                    'Private Label Clinical ',
-                    'Private Label Botanical ',
-                    'Private Label Custom '
-                ];
-
-                cardsGrid.innerHTML = variantPrefixes.map(function (prefix, idx) {
-                    var imgSrc = existingImgs[idx % Math.max(existingImgs.length, 1)] || fallbackImg;
-                    var title = prefix + activeSubLabel;
-                    var safeTitle = title.replace(/"/g, '&quot;');
-                    return '<div class="cat-product-card">'
-                        + '<div class="cat-product-thumb"><img src="' + imgSrc + '" alt="' + safeTitle + '" loading="lazy"></div>'
-                        + '<h3>' + title + '</h3>'
-                        + '<button type="button" class="cat-enquiry-btn js-open-quote-modal" data-product="' + safeTitle + '">Enquiry</button>'
-                        + '</div>';
-                }).join('');
-            }
-        }
     }
 
     var leftSideInclude = document.getElementById('leftSideCategoryList');
